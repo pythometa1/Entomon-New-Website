@@ -1,135 +1,116 @@
 import React from "react";
 import { Carousel } from "react-responsive-carousel";
-import "react-responsive-carousel/lib/styles/carousel.min.css"; // Import carousel styles
+import "react-responsive-carousel/lib/styles/carousel.min.css";
 import c1 from "../assets/ServiceType/c1.jpeg";
 import c2 from "../assets/ServiceType/c2.jpeg";
 import c4 from "../assets/ServiceType/c4.jpeg";
 import c5 from "../assets/ServiceType/c5.avif";
 import c6 from "../assets/ServiceType/c6.png";
 
+const clients = [
+	{
+		img: c1,
+		name: "Goderaj Infinity",
+		desc: "Annual maintenance for general pest control for Goderaj Infinity premises",
+	},
+	{
+		img: c4,
+		name: "Goderaj Rejue",
+		desc: "Annual maintenance for general pest control for Goderaj Rejue premises",
+	},
+	{
+		img: c2,
+		name: "Water purification factory",
+		desc: "Annual maintenance for general pest control for Factory premises",
+	},
+	{
+		img: c6,
+		name: "Bank Of Maharastra",
+		desc: "Good customer with Yearly contract with pestokiller",
+	},
+	{
+		img: c5,
+		name: "State bank of India",
+		desc: "Provided good quality service to SBI",
+	},
+];
+
 function Client() {
-  return (
-    <div className="bg-gray-50 py-8">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-3xl font-extrabold text-gray-900 text-center mb-8">
-          Our Valued Clients
-        </h1>
+	return (
+		<div className="bg-gradient-to-br from-green-50 via-white to-green-100 py-10">
+			<div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+				<h1 className="text-4xl sm:text-5xl font-extrabold text-green-800 text-center mb-2 tracking-tight font-serif drop-shadow-lg">
+					Our valued clients
+				</h1>
+				<p className="text-lg sm:text-xl text-green-700 text-center mb-8 font-medium font-sans">
+					Trusted by leading organizations for reliable, long-term pest control
+					solutions.
+				</p>
 
-        {/* Use carousel for small screens and grid for larger screens */}
-        <div className="md:hidden">
-          <Carousel
-            showArrows={true}
-            showStatus={false}
-            showThumbs={false}
-            infiniteLoop={true}
-            autoPlay={true}
-            interval={3000} // Adjust the slide interval as needed
-          >
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c1}
-                alt="Goderaj Infinity"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">Goderaj Infinity</p>
-              <p className="text-gray-600">Anual maintace for general pest control for goderaj premises</p>
-            </div>
+				{/* Mobile Carousel: Square images, lazy loading */}
+				<div className="md:hidden">
+					<Carousel
+						showArrows={true}
+						showStatus={false}
+						showThumbs={false}
+						infiniteLoop={true}
+						autoPlay={true}
+						interval={3000}
+						swipeable={true}
+						emulateTouch={true}
+						className="rounded-xl"
+					>
+						{clients.map((client, idx) => (
+							<div key={idx} className="flex flex-col items-center">
+								<img
+									src={client.img}
+									alt={client.name}
+									loading="lazy"
+									className="w-56 h-56 object-cover rounded-xl shadow-lg"
+									style={{
+										aspectRatio: "1 / 1",
+										maxWidth: "100%",
+										maxHeight: 224,
+									}}
+								/>
+								<p className="mt-4 text-xl font-bold text-green-900 font-serif text-center">
+									{client.name}
+								</p>
+								<p className="text-green-700 text-base px-2 text-center font-sans">
+									{client.desc}
+								</p>
+							</div>
+						))}
+					</Carousel>
+				</div>
 
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c4}
-                alt="Goderaj Rejue"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">Goderaj Rejue</p>
-              <p className="text-gray-600">Anual maintace for general pest control for goderaj premises</p>
-            </div>
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c2}
-                alt="Water purification factory"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">Water purification factory</p>
-              <p className="text-gray-600">Anual maintace for general pest control for Factory premises</p>
-            </div>
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c6}
-                alt="Bank Of Maharastra"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">Bank Of Maharastra</p>
-              <p className="text-gray-600">Good customer with Yearly contract with pestokiller</p>
-            </div>
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c5}
-                alt="State bank of India"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">State bank of India</p>
-              <p className="text-gray-600">Provided good quality service to SBI </p>
-            </div>
-
-            {/* Repeat the above card structure for more clients */}
-          </Carousel>
-        </div>
-
-        <div className="hidden md:block">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c1}
-                alt="Goderaj Infinity"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">Goderaj Infinity</p>
-              <p className="text-gray-600">Anual maintace for general pest control for Goderaj Infinity premises</p>
-            </div>
-
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c4}
-                alt="Goderaj Rejue"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">Goderaj Rejue</p>
-              <p className="text-gray-600">Anual maintace for general pest control for goderaj premises</p>
-            </div>
-
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c2}
-                alt="Water purification factory"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">Water purification factory</p>
-              <p className="text-gray-600">Anual maintace for general pest control for Factory premises</p>
-            </div>
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c6}
-                alt="Bank Of Maharastra"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">Bank Of Maharastra</p>
-              <p className="text-gray-600">Good customer with Yearly contract with pestokiller</p>
-            </div>
-            <div className="bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:scale-105 cursor-pointer">
-              <img
-                src={c5}
-                alt="State bank of India"
-                className="w-full h-48 object-cover rounded-lg mb-4"
-              />
-              <p className="text-lg font-semibold">State bank of India</p>
-              <p className="text-gray-600">Provided good quality service to SBI</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+				{/* Desktop Grid: Square images, lazy loading */}
+				<div className="hidden md:grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-10 mt-8">
+					{clients.map((client, idx) => (
+						<div key={idx} className="flex flex-col items-center">
+							<img
+								src={client.img}
+								alt={client.name}
+								loading="lazy"
+								className="w-44 h-44 object-cover rounded-xl shadow-lg"
+								style={{
+									aspectRatio: "1 / 1",
+									maxWidth: "100%",
+									maxHeight: 176,
+								}}
+							/>
+							<p className="mt-4 text-xl font-bold text-green-900 font-serif text-center">
+								{client.name}
+							</p>
+							<p className="text-green-700 text-base px-2 text-center font-sans">
+								{client.desc}
+							</p>
+						</div>
+					))}
+				</div>
+			</div>
+		</div>
+	);
 }
 
 export default Client;

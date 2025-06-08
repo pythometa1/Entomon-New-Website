@@ -143,17 +143,7 @@ const Contact = () => {
               required
             />
           </div>
-          {/* <div className="mb-4">
-            <label className="block font-bold">Email *</label>
-            <input
-              type="email"
-              name="email"
-              value={formData.email}
-              onChange={handleChange}
-              className="w-full px-4 py-4 font-semibold border rounded-md focus:outline-none focus:border-blue-500"
-              placeholder="Your Email"
-            />
-          </div> */}
+        
           <div className="mb-4">
             <label className="block font-bold">Phone *</label>
             <input

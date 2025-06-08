@@ -13,20 +13,20 @@
 /* Specific animations for WhatsApp, Phone, and Email icons */
 .glow-icon-whatsapp {
   animation: bounce-whatsapp 1s infinite alternate;
-  color: #25d366;
+  color: #126D34;
   text-shadow: 0 0 10px #25d366;
 }
 
 .glow-icon-phone {
   animation: bounce-phone 1s infinite alternate-reverse;
-  color: #34b7f1;
-  text-shadow: 0 0 10px #34b7f1;
+  color:#ea4335;
+  text-shadow: 0 0 10px#ea4335;
 }
 
 .glow-icon-email {
   animation: bounce-email 1s infinite alternate;
-  color: #ea4335;
-  text-shadow: 0 0 10px #ea4335;
+  color: #31C2DF;
+  text-shadow: 0 0 10px #3553EA;
 }
 
 /* Keyframes for bounce animations */

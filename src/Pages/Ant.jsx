@@ -44,22 +44,22 @@ const Ant = () => {
       <section className="bg-white rounded-xl shadow-xl p-4 sm:p-6 max-w-2xl md:max-w-4xl mx-auto mb-8 border border-green-100">
         <div className="flex flex-col items-center mb-4">
           <span role="img" aria-label="Ant" style={{ fontSize: "2.5rem", lineHeight: 1 }} className="mb-2">🐜</span>
-          <h1 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-green-800 text-center mb-2 tracking-tight leading-tight">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-green-800 text-center mb-2 tracking-tight leading-tight">
             Best Ant Pest Control Services in Pune
           </h1>
         </div>
-        <p className="mb-4 text-sm sm:text-base md:text-lg text-gray-900 text-left font-medium max-w-xs sm:max-w-md lg:max-w-2xl mx-auto leading-relaxed">
+        <p className="mb-4 text-lg sm:text-xl md:text-2xl text-gray-900 text-left font-medium max-w-xs sm:max-w-md lg:max-w-2xl mx-auto leading-relaxed">
           Are ants invading your home or office in Pune? You're not alone! Ant infestations are common in Baner, Kharadi, Wakad, Hinjewadi, Hadapsar, Pimpri-Chinchwad, Viman Nagar & more.
           <span className="font-semibold text-green-700">
             Our expert ant pest control services in Pune offer fast, affordable, and long-lasting solutions.
           </span>
         </p>
-        <p className="text-sm sm:text-base text-gray-700 text-center font-medium max-w-md mx-auto">
+        <p className="text-lg sm:text-xl text-gray-700 text-center font-medium max-w-md mx-auto">
           100% Safe &amp; Herbal | Odourless Gel &amp; Spray | Same-Day Service
         </p>
 
-        <h2 className="text-base sm:text-lg font-bold text-green-700 mt-4 mb-2">✅ Why Choose Our Ant Control in Pune?</h2>
-        <ul className="list-disc ml-5 mb-3 text-xs sm:text-base text-gray-800 font-medium">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">✅ Why Choose Our Ant Control in Pune?</h2>
+        <ul className="list-disc ml-5 mb-3 text-lg sm:text-xl text-gray-800 font-medium">
           <li>100% Safe &amp; Herbal Ant Treatment</li>
           <li>Odourless Gel &amp; Spray Options Available</li>
           <li>Same-Day Ant Removal Service</li>
@@ -68,8 +68,8 @@ const Ant = () => {
           <li>AMC (Annual Maintenance Contracts) Available</li>
         </ul>
 
-        <h2 className="text-base sm:text-lg font-bold text-green-700 mt-4 mb-2">📍 Ant Pest Control Services Available in:</h2>
-        <ul className="list-disc ml-5 mb-3 text-xs sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">📍 Ant Pest Control Services Available in:</h2>
+        <ul className="list-disc ml-5 mb-3 text-lg sm:text-xl text-gray-800">
           <li>Ant Control in Baner</li>
           <li>Ant Pest Control in Wakad</li>
           <li>Ant Removal Services in Kharadi</li>
@@ -78,8 +78,8 @@ const Ant = () => {
           <li>And all surrounding areas in Pune</li>
         </ul>
 
-        <h2 className="text-base sm:text-lg font-bold text-green-700 mt-4 mb-2">🧪 Our 3-Step Ant Control Process</h2>
-        <ol className="list-decimal ml-5 mb-3 text-xs sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">🧪 Our 3-Step Ant Control Process</h2>
+        <ol className="list-decimal ml-5 mb-3 text-lg sm:text-xl text-gray-800">
           <li>
             <span className="font-semibold">Site Inspection:</span> Our technician visits your location and identifies the infested areas.
           </li>
@@ -91,8 +91,8 @@ const Ant = () => {
           </li>
         </ol>
 
-        <h2 className="text-base sm:text-lg font-bold text-green-700 mt-4 mb-2">💬 Common Ant Complaints We Solve</h2>
-        <ul className="list-disc ml-5 mb-3 text-xs sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">💬 Common Ant Complaints We Solve</h2>
+        <ul className="list-disc ml-5 mb-3 text-lg sm:text-xl text-gray-800">
           <li>Ants in kitchen cabinets</li>
           <li>Ant nests in bathroom drains</li>
           <li>Carpenter ant infestations</li>
@@ -100,9 +100,9 @@ const Ant = () => {
           <li>Health risks due to ant contamination</li>
         </ul>
 
-        <h2 className="text-base sm:text-lg font-bold text-green-700 mt-4 mb-2">💲 Ant Control – Transparent & Fair Pricing</h2>
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">💲 Ant Control – Transparent & Fair Pricing</h2>
         <div className="overflow-x-auto mb-3">
-          <table className="w-full border text-xs sm:text-sm md:text-base">
+          <table className="w-full border text-lg sm:text-xl md:text-2xl">
             <thead>
               <tr className="bg-green-50">
                 <th className="border px-2 py-1">Property Type</th>
@@ -140,8 +140,8 @@ const Ant = () => {
           </table>
         </div>
 
-        <h2 className="text-base sm:text-lg font-bold text-green-700 mt-4 mb-2">🕐 When Should You Book Ant Control?</h2>
-        <ul className="list-disc ml-5 mb-3 text-xs sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">🕐 When Should You Book Ant Control?</h2>
+        <ul className="list-disc ml-5 mb-3 text-lg sm:text-xl text-gray-800">
           <li>You’ve spotted more than a few ants in a day</li>
           <li>You notice ant trails or nests</li>
           <li>After monsoon season starts</li>
@@ -149,8 +149,8 @@ const Ant = () => {
           <li>You run a food or health-related business</li>
         </ul>
 
-        <h2 className="text-base sm:text-lg font-bold text-green-700 mt-4 mb-2">📞 Book Ant Pest Control in Pune Today!</h2>
-        <ul className="ml-2 mb-2 text-xs sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">📞 Book Ant Pest Control in Pune Today!</h2>
+        <ul className="ml-2 mb-2 text-lg sm:text-xl text-gray-800">
           <li className="flex items-center gap-2 mb-2">
             <span className="font-semibold flex items-center">
               <svg xmlns="http://www.w3.org/2000/svg" className="inline-block mr-1" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
@@ -198,40 +198,40 @@ const Ant = () => {
       </section>
 
       <div className="max-w-2xl md:max-w-5xl mx-auto p-2 sm:p-6">
-        <h2 className="text-xl sm:text-2xl font-bold text-black mb-4">Important Ant Control FAQs</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-black mb-4">Important Ant Control FAQs</h2>
         <div className="faq mb-4">
-          <h3 className="text-base sm:text-lg font-semibold text-green-700">Q. What are charges for ant control services in Pune?</h3>
-          <p className="text-gray-700 mt-2 text-sm">Estimated charges for ant control services in Pune can vary depending upon factors such as the size of the property and the severity of the infestation. It may range from Rs 1500 to Rs 10,000.</p>
+          <h3 className="text-xl sm:text-2xl font-semibold text-green-700">Q. What are charges for ant control services in Pune?</h3>
+          <p className="text-lg sm:text-xl text-gray-700 mt-2">Estimated charges for ant control services in Pune can vary depending upon factors such as the size of the property and the severity of the infestation. It may range from Rs 1500 to Rs 10,000.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-base sm:text-lg font-semibold text-green-700">Q. Why hiring ant control services in Pune is imperative?</h3>
-          <p className="text-gray-700 mt-2 text-sm">Ants can quickly become a nuisance in your home, contaminating food and surfaces. Some species can also cause structural damage. Hiring professional ant control services ensures effective eradication of ants and helps prevent future infestations.</p>
+          <h3 className="text-xl sm:text-2xl font-semibold text-green-700">Q. Why hiring ant control services in Pune is imperative?</h3>
+          <p className="text-lg sm:text-xl text-gray-700 mt-2">Ants can quickly become a nuisance in your home, contaminating food and surfaces. Some species can also cause structural damage. Hiring professional ant control services ensures effective eradication of ants and helps prevent future infestations.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-base sm:text-lg font-semibold text-green-700">Q. What are estimated charges for ant inspection in Pune?</h3>
-          <p className="text-gray-700 mt-2 text-sm">The estimated charges for ant inspection services in Pune can range from Rs 800 to Rs 3000, depending on the size of the property and the complexity of the inspection.</p>
+          <h3 className="text-xl sm:text-2xl font-semibold text-green-700">Q. What are estimated charges for ant inspection in Pune?</h3>
+          <p className="text-lg sm:text-xl text-gray-700 mt-2">The estimated charges for ant inspection services in Pune can range from Rs 800 to Rs 3000, depending on the size of the property and the complexity of the inspection.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-base sm:text-lg font-semibold text-green-700">Q. How long does ant treatment last?</h3>
-          <p className="text-gray-700 mt-2 text-sm">The effectiveness of ant treatment can vary depending on factors such as the type of treatment used, the species of ants, and environmental conditions. Typically, ant treatments can last from several weeks to several months.</p>
+          <h3 className="text-xl sm:text-2xl font-semibold text-green-700">Q. How long does ant treatment last?</h3>
+          <p className="text-lg sm:text-xl text-gray-700 mt-2">The effectiveness of ant treatment can vary depending on factors such as the type of treatment used, the species of ants, and environmental conditions. Typically, ant treatments can last from several weeks to several months.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-base sm:text-lg font-semibold text-green-700">Q. Is ant treatment safe for pets and children?</h3>
-          <p className="text-gray-700 mt-2 text-sm">Professional ant treatments are generally safe for pets and children when applied according to the manufacturer's instructions. However, it's essential to follow any precautions advised by the pest control provider to ensure safety.</p>
+          <h3 className="text-xl sm:text-2xl font-semibold text-green-700">Q. Is ant treatment safe for pets and children?</h3>
+          <p className="text-lg sm:text-xl text-gray-700 mt-2">Professional ant treatments are generally safe for pets and children when applied according to the manufacturer's instructions. However, it's essential to follow any precautions advised by the pest control provider to ensure safety.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-base sm:text-lg font-semibold text-green-700">Q. How can I prevent ant infestation in my home?</h3>
-          <p className="text-gray-700 mt-2 text-sm">To prevent ant infestation, seal entry points, eliminate food sources, keep your home clean and dry, and address any moisture issues. Regular inspections and maintenance can also help detect and prevent ant problems.</p>
+          <h3 className="text-xl sm:text-2xl font-semibold text-green-700">Q. How can I prevent ant infestation in my home?</h3>
+          <p className="text-lg sm:text-xl text-gray-700 mt-2">To prevent ant infestation, seal entry points, eliminate food sources, keep your home clean and dry, and address any moisture issues. Regular inspections and maintenance can also help detect and prevent ant problems.</p>
           <hr className="mt-6 border-t border-b border-gray-300" />
         </div>
         <section>
-          <h3 className='text-xl sm:text-2xl font-bold text-black mb-4'>Local Ant Control in Pune Near Me :</h3>
+          <h3 className='text-2xl sm:text-3xl font-bold text-black mb-4'>Local Ant Control in Pune Near Me :</h3>
           <ul className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2'>
             {locations.map((location) => (
               <li key={location}>
                 <Link
                   onClick={scrollToTopBook}
-                  className="text-blue-700 text-sm underline focus:outline-green-700"
+                  className="text-lg sm:text-xl underline font-semibold text-blue-700 focus:outline-green-700"
                   to={`/antp/${location}`}
                   aria-label={`Ant Control in ${location.replace(/-/g, ' ')}`}
                 >

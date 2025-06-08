@@ -30,7 +30,9 @@ const PestOptionsPage = () => {
   ];
 
   return (
-    <div className="bg-gradient-to-b from-green-50 via-green-100 to-white py-12 px-2 sm:px-6 lg:px-8 relative">
+    <div
+      className="py-12 px-2 sm:px-6 lg:px-8 relative"
+    >
       <Helmet>
         <title>Professional Pest Control Services Near You | Extermination and Treatment</title>
         <meta
@@ -44,13 +46,7 @@ const PestOptionsPage = () => {
       </Helmet>
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-10">
-          <div className="flex justify-center mb-4">
-            <span className="inline-flex items-center gap-2 bg-[white] text-[#2D6A4F] px-8 py-3 rounded-full shadow border-2 border-[#74C69D] font-bold text-lg sm:text-xl md:text-2xl tracking-wide">
-              <span className="text-2xl md:text-3xl">🌍</span>
-              <span className="tracking-tight"> Pest-Free & Healthy Homes</span>
-              <span className="text-2xl md:text-3xl">🌱</span>
-            </span>
-          </div>
+        
           <h1
             className="text-3xl sm:text-5xl md:text-6xl font-extrabold mb-4 tracking-tight"
             style={{
@@ -60,28 +56,35 @@ const PestOptionsPage = () => {
             }}
           >
             <span className="block">
-              <span className="text-[#2D6A4F] drop-shadow-md">Pest Control</span>{" "}
-              <span className="text-[#74C69D] font-semibold">Services</span>
+              <span
+                className="bg-[forestgreen] text-white px-3 py-1 rounded"
+                style={{
+                  display: "inline-block",
+                  fontWeight: 700,
+                  boxShadow: "0 2px 8px rgba(0,0,0,0.07)",
+                }}
+              >
+                Pest Control
+              </span>{" "}
+              <span className="text-[green] font-semibold">Services</span>
             </span>
           </h1>
           <p
             className="text-lg sm:text-2xl font-semibold mb-4 italic"
             style={{
-              color: "#6B7280",
+              color: "#0E0447",
               fontFamily: "'Roboto', 'Open Sans', Arial, sans-serif",
-              fontWeight: 500,
+              fontWeight: 501,
               letterSpacing: "0.01em",
             }}
           >
             Safe for Your Home, Family &amp; the Planet{" "}
-            <span role="img" aria-label="leaf">
-              🌿
-            </span>
+         
           </p>
           <div className="flex justify-center space-x-2 mt-4">
-  <span className="w-3 h-3 rounded-full bg-[#2D6A4F]"></span>
-  <span className="w-3 h-3 rounded-full bg-[#F4A261]"></span>
-  <span className="w-3 h-3 rounded-full bg-[#E76F51]"></span>
+  <span className="w-3 h-3 rounded-full bg-[#026237]"></span>
+  <span className="w-3 h-3 rounded-full bg-[#FF8725]"></span>
+  <span className="w-3 h-3 rounded-full bg-[#ED4848]"></span>
 </div>
           <div className="flex justify-center mt-2">
             <span
@@ -108,12 +111,12 @@ const PestOptionsPage = () => {
               onClick={() => handleRedirect(service.path)}
               className="group flex flex-col items-center bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer overflow-hidden p-4 border"
               style={{
-                borderColor: "white",
+                borderColor: "gainsboro",
                 fontFamily: "'Roboto', 'Open Sans', Arial, sans-serif",
               }}
             >
               <div
-                className="flex items-center justify-center mb-3 w-24 h-24 md:w-30 md:h-32 "
+                className="flex items-center justify-center mb-3 w-25 h-25 md:w-30 md:h-32 "
                 style={{
                   background: "white",
                   aspectRatio: "1 / 1",
@@ -129,7 +132,7 @@ const PestOptionsPage = () => {
               <h3
                 className="text-base md:text-lg font-bold mt-2 text-center group-hover:text-[#2D6A4F] transition-colors duration-200"
                 style={{
-                  color: "#333333",
+                  color: "#0F310B",
                   fontFamily: "'Poppins', 'Montserrat', Arial, sans-serif",
                   fontWeight: 600,
                 }}

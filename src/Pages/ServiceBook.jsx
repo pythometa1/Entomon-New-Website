@@ -72,20 +72,22 @@ const Contact = () => {
   );
 
   return (
-    <div className="flex flex-col items-center justify-start bg-gradient-to-t from-green-50 via-green-100 to-white pt-2 pb-0">
-      <div className="w-full max-w-lg mx-auto px-2 sm:px-4">
-        <h2 className="text-base md:text-lg md:text-xl font-semibold text-center mt-4 mb-4 tracking-tight">
-          Hire a{" "}
+    <div
+      className="flex flex-col items-center justify-start min-h-screen py-12 px-2 sm:px-6 lg:px-8 relative "
+    >
+      <div className="w-full max-w-lg mx-auto px-4 md:px-4">
+        <h2 className="text-base md:text-lg md:text-xl font-bold text-center mt-1 mb-4 tracking-tight">
+          Hire A{" "}
           <span className="bg-red-600 text-white px-2 py-1 rounded">
             Best Pest Control
           </span>{" "}
-          Near You in just 2 Min
+          Near You In Just 2 Min
         </h2>
         <form
           onSubmit={sendEmail}
-          className="flex flex-col space-y-3 bg-white rounded-md shadow-md p-3 sm:p-5 border border-gray-200"
+          className="flex flex-col space-y-3 bg-gray-50 rounded-md shadow-md p-3 sm:p-5 border border-gray-300"
         >
-          <div className="text-green-700 text-sm sm:text-base font-semibold text-center mb-2">
+          <div className="text-green-700 text-lg sm:text-base font-semibold text-center mb-2">
             Get a{" "}
             <span className="text-white bg-green-600 px-2 py-1 rounded shadow-sm">
               FREE Quotes

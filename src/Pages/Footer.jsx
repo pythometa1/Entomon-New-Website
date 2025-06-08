@@ -10,7 +10,7 @@ import HomeIcon from "@mui/icons-material/Home";
 import React from "react";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom/cjs/react-router-dom.min";
-import Payment from "../assets/Footer/payment.png";
+
 
 const Footer = () => {
   const scrollToTop = () => {
@@ -104,12 +104,7 @@ const Footer = () => {
               </a>
             </div>
           </address>
-          <img
-            src={Payment}
-            alt="Payment Methods"
-            className="mt-6 rounded-lg shadow-md"
-            style={{ maxWidth: "120px" }}
-          />
+          {/* Payment image removed */}
         </div>
       </div>
       <div className="text-center mt-6 text-green-600 text-xs tracking-wide">

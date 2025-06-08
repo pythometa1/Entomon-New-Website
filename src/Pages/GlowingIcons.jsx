@@ -6,33 +6,36 @@ import "./GlowingIcons.css"; // Import a CSS file for styling
 
 const GlowingIcons = () => {
   return (
-    <div className="fixed bottom-4 xsm:bottom-96 right-4 md:bottom-72 md:right-8 space-y-8 flex flex-col">
-      <a
-        href="tel:+918010281236"
-        className="glow-icon glow-icon-phone text-blue-600 hover:text-blue-700">
-        <FontAwesomeIcon
-          icon={faPhone}
-          className="w-8 h-8 md:w-12 md:h-12 sm:w-12 sm:h-12 xsm:h-10 xsm:w-10"
-        />
-      </a>
-      <a
-        href="https://api.whatsapp.com/send?phone=918010281236"
-        className="glow-icon glow-icon-whatsapp text-green-500 hover:text-green-700"
-      >
-        <FontAwesomeIcon
-          icon={faWhatsapp}
-          className="w-8 h-8 md:w-12 md:h-12 sm:w-12 sm:h-12 xsm:h-10 xsm:w-10"
-        />
-      </a>
-      <a
-        href="mailto:entomon.pestsolution@gmail.com"
-        className="glow-icon glow-icon-email text-red-600 hover:text-red-700"
-      >
-        <FontAwesomeIcon
-          icon={faEnvelope}
-          className="w-8 h-8 md:w-12 md:h-12 sm:w-12 sm:h-12 xsm:h-10 xsm:w-10"
-        />
-      </a>
+    <div className="fixed inset-0 flex flex-col items-end justify-center md:bottom-72 md:top-auto md:right-8 md:inset-auto md:fixed md:flex-col md:items-end md:justify-end z-50 pointer-events-none">
+      <div className="flex flex-col space-y-8 mr-4 md:mr-0 mb-0 md:mb-0 pointer-events-auto">
+        <a
+          href="tel:+918010281236"
+          className="glow-icon glow-icon-phone"
+        >
+          <FontAwesomeIcon
+            icon={faPhone}
+            className="w-12 h-12 md:w-16 md:h-16"
+          />
+        </a>
+        <a
+          href="https://api.whatsapp.com/send?phone=918010281236"
+          className="glow-icon glow-icon-whatsapp"
+        >
+          <FontAwesomeIcon
+            icon={faWhatsapp}
+            className="w-12 h-12 md:w-16 md:h-16"
+          />
+        </a>
+        <a
+          href="mailto:entomon.pestsolution@gmail.com"
+          className="glow-icon glow-icon-email"
+        >
+          <FontAwesomeIcon
+            icon={faEnvelope}
+            className="w-12 h-12 md:w-16 md:h-16"
+          />
+        </a>
+      </div>
     </div>
   );
 };

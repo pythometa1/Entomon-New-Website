@@ -1,4 +1,3 @@
-
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 
@@ -32,20 +31,20 @@ const Mouse = () => {
       <section className="information bg-white rounded-xl shadow-xl p-4 sm:p-6 max-w-2xl md:max-w-4xl mx-auto mb-8 border border-green-100">
         <div className="flex flex-col items-center mb-4">
           <span role="img" aria-label="Mouse" style={{ fontSize: "3.5rem", lineHeight: 1 }} className="mb-2">🐭</span>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-green-800 text-center mb-2 tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-green-800 text-center mb-2 tracking-tight leading-tight">
             Best Mouse & Rodent Pest Control Services in Pune
           </h1>
-          <p className="text-base sm:text-lg text-gray-700 text-center font-medium max-w-md">
+          <p className="text-lg sm:text-xl text-gray-700 text-center font-medium max-w-md">
             Guaranteed Removal | Humane & Safe | Same-Day Service
           </p>
         </div>
 
-        <p className="mb-4 text-sm sm:text-base md:text-lg text-gray-800 text-center">
+        <p className="mb-4 text-base sm:text-lg md:text-xl text-gray-800 text-center">
           Are rats or mice sneaking around your home or office in Pune? You’re not alone! Rodent infestations are rising across Baner, Kharadi, Wakad, Hinjewadi, Hadapsar, Pimpri-Chinchwad, and Viman Nagar. <span className="font-semibold text-green-700">Our expert mouse pest control services in Pune offer fast, humane, and long-lasting solutions.</span>
         </p>
 
-        <h2 className="text-lg sm:text-xl font-bold text-green-700 mt-4 mb-2">✅ Why Choose Us for Mouse/Rodent Control in Pune?</h2>
-        <ul className="list-disc ml-5 mb-3 text-sm sm:text-base text-gray-800 font-medium">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">✅ Why Choose Us for Mouse/Rodent Control in Pune?</h2>
+        <ul className="list-disc ml-5 mb-3 text-base sm:text-lg text-gray-800 font-medium">
           <li>100% Safe &amp; Herbal Rodent Treatment</li>
           <li>Glue Traps, Bait Stations &amp; Rodent Repellents</li>
           <li>Same-Day Mouse Removal Service</li>
@@ -54,8 +53,8 @@ const Mouse = () => {
           <li>AMC (Annual Maintenance Contracts) Available</li>
         </ul>
 
-        <h2 className="text-lg sm:text-xl font-bold text-green-700 mt-4 mb-2">📍 Service Areas Covered in Pune</h2>
-        <ul className="list-disc ml-5 mb-3 text-sm sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">📍 Service Areas Covered in Pune</h2>
+        <ul className="list-disc ml-5 mb-3 text-base sm:text-lg text-gray-800">
           <li>Mouse Control in Baner</li>
           <li>Rodent Control in Wakad</li>
           <li>Rat Removal in Kharadi</li>
@@ -64,8 +63,8 @@ const Mouse = () => {
           <li>All major residential &amp; commercial areas in Pune</li>
         </ul>
 
-        <h2 className="text-lg sm:text-xl font-bold text-green-700 mt-4 mb-2">🧪 Our 3-Step Rodent Control Process</h2>
-        <ol className="list-decimal ml-5 mb-3 text-sm sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">🧪 Our 3-Step Rodent Control Process</h2>
+        <ol className="list-decimal ml-5 mb-3 text-base sm:text-lg text-gray-800">
           <li>
             <span className="font-semibold">Site Inspection:</span> Our technician inspects for rodent droppings, nests, gnaw marks, and entry points.
           </li>
@@ -77,8 +76,8 @@ const Mouse = () => {
           </li>
         </ol>
 
-        <h2 className="text-lg sm:text-xl font-bold text-green-700 mt-4 mb-2">💬 Common Mouse/Rodent Complaints We Solve</h2>
-        <ul className="list-disc ml-5 mb-3 text-sm sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">💬 Common Mouse/Rodent Complaints We Solve</h2>
+        <ul className="list-disc ml-5 mb-3 text-base sm:text-lg text-gray-800">
           <li>Mice or rats inside kitchen cabinets</li>
           <li>Rodent droppings near food or sinks</li>
           <li>Scratching noises from walls or ceilings</li>
@@ -87,9 +86,9 @@ const Mouse = () => {
           <li>Health risks from rodent-borne diseases</li>
         </ul>
 
-        <h2 className="text-lg sm:text-xl font-bold text-green-700 mt-4 mb-2">💲 Pricing – Affordable & Transparent</h2>
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">💲 Pricing – Affordable & Transparent</h2>
         <div className="overflow-x-auto mb-3">
-          <table className="w-full border text-xs sm:text-sm md:text-base">
+          <table className="w-full border text-base sm:text-lg md:text-xl">
             <thead>
               <tr className="bg-green-50">
                 <th className="border px-2 py-1">Property Type</th>
@@ -127,8 +126,8 @@ const Mouse = () => {
           </table>
         </div>
 
-        <h2 className="text-lg sm:text-xl font-bold text-green-700 mt-4 mb-2">🕐 When Should You Book?</h2>
-        <ul className="list-disc ml-5 mb-3 text-sm sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">🕐 When Should You Book?</h2>
+        <ul className="list-disc ml-5 mb-3 text-base sm:text-lg text-gray-800">
           <li>You’ve seen mouse droppings or chew marks</li>
           <li>You hear scratching or squeaking at night</li>
           <li>There’s food spillage or gnawed packaging</li>
@@ -136,8 +135,8 @@ const Mouse = () => {
           <li>You run a restaurant, hotel, or grocery shop</li>
         </ul>
 
-        <h2 className="text-lg sm:text-xl font-bold text-green-700 mt-4 mb-2">📞 Book Rodent Pest Control in Pune Today!</h2>
-        <ul className="ml-2 mb-2 text-sm sm:text-base text-gray-800">
+        <h2 className="text-xl sm:text-2xl font-bold text-green-700 mt-4 mb-2">📞 Book Rodent Pest Control in Pune Today!</h2>
+        <ul className="ml-2 mb-2 text-base sm:text-lg text-gray-800">
           <li className="flex items-center gap-2 mb-2">
             <span className="font-semibold flex items-center">
               <svg xmlns="http://www.w3.org/2000/svg" className="inline-block mr-1" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
@@ -180,7 +179,7 @@ const Mouse = () => {
             </Link>
             <a
               href="/contact"
-              className="text-blue-700 underline font-semibold hover:text-green-700 transition ml-2 lg:hidden text-sm"
+              className="text-blue-700 underline font-semibold hover:text-green-700 transition ml-2 lg:hidden text-base"
               style={{ minWidth: "auto" }}
             >
               Click Here to Book Now
@@ -190,30 +189,30 @@ const Mouse = () => {
       </section>
 
       <div className="max-w-2xl md:max-w-5xl mx-auto p-2 sm:p-6">
-        <h1 className="text-2xl sm:text-3xl font-bold text-black mb-4">Important Mouse Control FAQs</h1>
+        <h1 className="text-3xl sm:text-4xl font-bold text-black mb-4">Important Mouse Control FAQs</h1>
         <div className="faq mb-4">
-          <h3 className="text-xl font-semibold text-green-700">Q. What are charges for mouse control services in Pune?</h3>
-          <p className="text-gray-700 mt-3">Estimated charges for mouse control services in Pune can be in the range of Rs 1200 to Rs 8200 depending upon the size of the property and level of infestation.</p>
+          <h3 className="text-2xl font-semibold text-green-700">Q. What are charges for mouse control services in Pune?</h3>
+          <p className="text-lg text-gray-700 mt-3">Estimated charges for mouse control services in Pune can be in the range of Rs 1200 to Rs 8200 depending upon the size of the property and level of infestation.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-xl font-semibold text-green-700">Q. Why hiring mouse control services in Pune is imperative?</h3>
-          <p className="text-gray-700 mt-3">We at Get Mouse Control are in the niche for several years. Hence, we completely understand the needs of professional mouse control services. We understand well that mice are a nuisance. They are a great threat to health and are noted for spreading diseases. So, it is imperative to hire professional mouse control services in Pune to get rid of life-threatening mice.</p>
+          <h3 className="text-2xl font-semibold text-green-700">Q. Why hiring mouse control services in Pune is imperative?</h3>
+          <p className="text-lg text-gray-700 mt-3">We at Get Mouse Control are in the niche for several years. Hence, we completely understand the needs of professional mouse control services. We understand well that mice are a nuisance. They are a great threat to health and are noted for spreading diseases. So, it is imperative to hire professional mouse control services in Pune to get rid of life-threatening mice.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-xl font-semibold text-green-700">Q. What are estimated charges for mouse inspection in Pune?</h3>
-          <p className="text-gray-700 mt-3">The estimated charges for mouse inspection services in Pune will vary based on the size of the property and the extent of the inspection required. It can range from Rs 500 to Rs 2000.</p>
+          <h3 className="text-2xl font-semibold text-green-700">Q. What are estimated charges for mouse inspection in Pune?</h3>
+          <p className="text-lg text-gray-700 mt-3">The estimated charges for mouse inspection services in Pune will vary based on the size of the property and the extent of the inspection required. It can range from Rs 500 to Rs 2000.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-xl font-semibold text-green-700">Q. How long does mouse treatment last?</h3>
-          <p className="text-gray-700 mt-3">The duration of mouse treatment effectiveness can vary depending on factors such as the type of treatment used, the severity of the infestation, and environmental conditions. Generally, mouse treatments can last anywhere from a few weeks to a few months.</p>
+          <h3 className="text-2xl font-semibold text-green-700">Q. How long does mouse treatment last?</h3>
+          <p className="text-lg text-gray-700 mt-3">The duration of mouse treatment effectiveness can vary depending on factors such as the type of treatment used, the severity of the infestation, and environmental conditions. Generally, mouse treatments can last anywhere from a few weeks to a few months.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-xl font-semibold text-green-700">Q. Is mouse treatment safe for pets and children?</h3>
-          <p className="text-gray-700 mt-3">Most mouse treatments are formulated to be safe for pets and children when applied by trained professionals following recommended guidelines. However, it's essential to discuss any concerns with your mouse control provider and take necessary precautions during and after the treatment.</p>
+          <h3 className="text-2xl font-semibold text-green-700">Q. Is mouse treatment safe for pets and children?</h3>
+          <p className="text-lg text-gray-700 mt-3">Most mouse treatments are formulated to be safe for pets and children when applied by trained professionals following recommended guidelines. However, it's essential to discuss any concerns with your mouse control provider and take necessary precautions during and after the treatment.</p>
         </div>
         <div className="faq mb-4">
-          <h3 className="text-xl font-semibold text-green-700">Q. How can I prevent mouse infestation in my home?</h3>
-          <p className="text-gray-700 mt-3">To prevent mouse infestation, you can take measures such as sealing entry points, keeping food stored in airtight containers, maintaining cleanliness, and scheduling regular mouse inspections.</p>
+          <h3 className="text-2xl font-semibold text-green-700">Q. How can I prevent mouse infestation in my home?</h3>
+          <p className="text-lg text-gray-700 mt-3">To prevent mouse infestation, you can take measures such as sealing entry points, keeping food stored in airtight containers, maintaining cleanliness, and scheduling regular mouse inspections.</p>
           <hr className=" mt-8 border-t border-b border-gray-300" />
         </div>
         <section>
@@ -221,7 +220,11 @@ const Mouse = () => {
           <div className='grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-3 gap-2'>
             {locations.map((location) => (
               <ul key={location}>
-                <Link onClick={scrollToTopBook} className="text-blue-700 text-sm" to={`/mousep/${location}`}>
+                <Link
+                  onClick={scrollToTopBook}
+                  className="text-lg sm:text-base font-semibold text-blue-700"
+                  to={`/mousep/${location}`}
+                >
                   Mouse Control in {location.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ')}
                 </Link>
               </ul>

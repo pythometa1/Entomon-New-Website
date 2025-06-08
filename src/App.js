@@ -32,7 +32,7 @@ import BookService from "./Pages/ServiceBook";
 import Termite from "./Pages/Termite";
 import Testimonial from "./Pages/Testimonial";
 import ThankYou from "./Pages/ThankYou";
-import Rate from "./Pages/Rate";
+
 
 function App() {
   useEffect(() => {
@@ -43,7 +43,7 @@ function App() {
   }, []);
 
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="bg-gradient-to-br from-green-50 via-white to-green-100 min-h-[40vh] flex flex-col min-h-screen">
       <Router>
         <Header />
         
@@ -88,10 +88,9 @@ function App() {
                     <BookService />
                     <HowItsWork />
                     <HomePage />
-                    <Rate />
-                    <FAQsPune />
                     <Testimonial />
                     <Client />
+                    <FAQsPune />        
                     <GlowingIcons />
                   </>
                 );

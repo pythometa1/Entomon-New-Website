@@ -145,6 +145,57 @@ function FAQsPune() {
                     ))}
                 </div>
             </section>
+            {/* --- Add Keyword Links Section Below --- */}
+            <section className="mt-8">
+                <h3 className="text-2xl font-bold text-green-700 mb-3">Popular Searches</h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
+                    {[
+                        "local pest controllers near me",
+                        "bedbugs exterminator near me",
+                        "termite prevention treatment near me",
+                        "carpenter ant specialist near me",
+                        "certified pest control near me",
+                        "closest pest control company",
+                        "insect treatment companies near me",
+                        "pest control baner",
+                        "exterminator for skunks near me",
+                        "bed bug fumigation services near me",
+                        "organic pest management",
+                        "mouse exterminator cost near me",
+                        "pest control professional near me",
+                        "outdoor exterminators near me",
+                        "termite pest control in my area",
+                        "pest control near me",
+                        "pest exterminator near me",
+                        "insect control near me",
+                        "pest exterminator near me",
+                        "insect control near me",
+                        "bug service near me",
+                        "pest management near me",
+                        "pest and rodent control near me",
+                        "insect removal near me",
+                        "exterminator pest control near me",
+                        "exterminators close to me",
+                        "pest control close to me",
+                        "pest control exterminator near me",
+                        "pest fumigation near me",
+                        "near me pest control",
+                        "pest insect control near me",
+                        "pest control in near me",
+                        "rodent control pune",
+                        "pest killer near me"
+                    ].map((keyword, idx) => (
+                        <Link
+                            key={idx}
+                            to="/"
+                            onClick={scrollToTop}
+                            className="block text-blue-600 hover:text-green-700 text-sm underline transition"
+                        >
+                            {keyword}
+                        </Link>
+                    ))}
+                </div>
+            </section>
         </div>
     );
 }

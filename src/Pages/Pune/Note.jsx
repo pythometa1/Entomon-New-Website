@@ -1,6 +1,5 @@
 import React from 'react';
 import { useParams } from 'react-router-dom';
-import Photo from "../../assets/HowitsWork/pestphoto.jpg";
 
 function Note() {
     const { location } = useParams();
@@ -21,7 +20,7 @@ function Note() {
             <div>
                 <h1 className="text-xl font-bold mb-4 mt-4">Get the Best Pest Control in {locationFormatted} at Cheaper Rates</h1>
                 <div className="flex flex-col md:flex-row">
-                    <img src={Photo} alt="Pest control" className="w-full md:w-1/2 lg:w-1/3 mb-4 md:mb-0 md:mr-4" />
+                    
                     <div className="text-sm">
                         <p className="mb-2">
                             The service of pest control in {locationFormatted}, Pune is available to hire at cheaper rates. If you are

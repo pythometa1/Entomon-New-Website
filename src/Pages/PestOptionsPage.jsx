@@ -1,15 +1,15 @@
 import React from "react";
 import { Helmet } from "react-helmet";
 import { useHistory } from "react-router-dom";
-import Ant from "../assets/Option/ant.png";
-import BedBug from "../assets/Option/bedbug.png";
-import Cockroach from "../assets/Option/cockroach.png";
-import FleaFly from "../assets/Option/flea.png";
-import General from "../assets/Option/general.png";
-import Mosquito from "../assets/Option/mosquito.png";
-import Mouse from "../assets/Option/mouse.png";
-import Termite from "../assets/Option/termite.png";
-import BgImage from "../assets/Option/cockroach.png";
+import Ant from "../assets/Option/ant.webp";
+import BedBug from "../assets/Option/bedbug.webp";
+import Cockroach from "../assets/Option/cockroach.webp";
+import FleaFly from "../assets/Option/flea.webp";
+import General from "../assets/Option/general.webp";
+import Mosquito from "../assets/Option/mosquito.webp";
+import Mouse from "../assets/Option/mouse.webp";
+import Termite from "../assets/Option/termite.webp";
+import BgImage from "../assets/Option/cockroach.webp";
 
 const PestOptionsPage = () => {
   let history = useHistory();
@@ -86,23 +86,14 @@ const PestOptionsPage = () => {
   <span className="w-3 h-3 rounded-full bg-[#FF8725]"></span>
   <span className="w-3 h-3 rounded-full bg-[#ED4848]"></span>
 </div>
-          <div className="flex justify-center mt-2">
-            <span
-              className="inline-block px-4 py-2 rounded-lg shadow font-medium text-base sm:text-lg border"
-              style={{
-                background: "white",
-                color: "green",
-                borderColor: "goldenrod",
-                borderWidth: "1px",
-                borderStyle: "solid",
-                fontSize: "1.2rem",
-                fontWeight: 600,
-                fontFamily: "'Roboto', 'Open Sans', Arial, sans-serif",
-              }}
-            >
-              Trusted by 10,000+ Happy Customers
-            </span>
-          </div>
+          
+<div className="flex justify-center mt-2">
+  <span className="inline-block px-4 py-2 rounded-lg shadow-md font-semibold text-green-700 text-[1.2rem] sm:text-lg border border-yellow-600 bg-white font-roboto">
+    Trusted by 10,000+ Happy Customers
+  </span>
+</div>
+
+
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-2 sm:gap-5">
           {pestServices.map((service) => (

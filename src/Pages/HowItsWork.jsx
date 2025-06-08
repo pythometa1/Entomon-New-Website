@@ -1,8 +1,8 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
-import getQuoto from "../assets/HowitsWork/1.png";
-import Schedule from "../assets/HowitsWork/2.png";
-import HaveFun from "../assets/HowitsWork/havefun.jpg";
+import getQuoto from "../assets/HowitsWork/1.webp";
+import Schedule from "../assets/HowitsWork/2.webp";
+import HaveFun from "../assets/HowitsWork/havefun.webp";
 
 function HowItsWork() {
   return (

@@ -1,37 +1,38 @@
 import React from "react";
 import { Carousel } from "react-responsive-carousel";
 import "react-responsive-carousel/lib/styles/carousel.min.css";
-import c1 from "../assets/ServiceType/c1.jpeg";
-import c2 from "../assets/ServiceType/c2.jpeg";
-import c4 from "../assets/ServiceType/c4.jpeg";
-import c5 from "../assets/ServiceType/c5.avif";
-import c6 from "../assets/ServiceType/c6.png";
+import c1 from "../assets/ServiceType/c1.webp";
+import c2 from "../assets/ServiceType/c2.webp";
+import c4 from "../assets/ServiceType/c4.webp";
+import c3 from "../assets/ServiceType/c3.webp";
+import c6 from "../assets/ServiceType/c6.webp";
 
 const clients = [
 	{
-		img: c1,
+		img: c4,
 		name: "Goderaj Infinity",
 		desc: "Annual maintenance for general pest control for Goderaj Infinity premises",
 	},
 	{
-		img: c4,
-		name: "Goderaj Rejue",
-		desc: "Annual maintenance for general pest control for Goderaj Rejue premises",
+		img: c1,
+		name: "Goverment Hotel Catering",
+		desc: "Annual maintenance for general pest control for Hotel Catering Pune premises",
 	},
 	{
 		img: c2,
-		name: "Water purification factory",
-		desc: "Annual maintenance for general pest control for Factory premises",
+		name: "JM Four Hotel Pune",
+		desc: "Annual maintenance for general pest control for JM Four Hotel Pune premises",
+	},
+	{
+		img: c3,
+		name: "Tudip Technologies",
+		desc: "Annual maintenance for general pest control for Tudip Technologies premises",
+	
 	},
 	{
 		img: c6,
-		name: "Bank Of Maharastra",
-		desc: "Good customer with Yearly contract with pestokiller",
-	},
-	{
-		img: c5,
-		name: "State bank of India",
-		desc: "Provided good quality service to SBI",
+		name: "Manufacturing Industries water purification plant",
+		desc: "Pest control services for manufacturing industries water purification plant",
 	},
 ];
 

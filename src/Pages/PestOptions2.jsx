@@ -1,14 +1,14 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import { useHistory } from 'react-router-dom';
-import Ant from "../assets/Option/ant.png";
-import BedBug from "../assets/Option/bedbug.png";
-import Cockroach from "../assets/Option/cockroach.png";
-import FleaFly from "../assets/Option/flea.png";
-import Mosquito from "../assets/Option/mosquito.png";
-import Mouse from "../assets/Option/mouse.png";
-import Termite from "../assets/Option/termite.png";
-import WoodBorer from "../assets/Option/wood.png";
+import Ant from "../assets/Option/ant.webp";
+import BedBug from "../assets/Option/bedbug.webp";
+import Cockroach from "../assets/Option/cockroach.webp";
+import FleaFly from "../assets/Option/flea.webp";
+import Mosquito from "../assets/Option/mosquito.webp";
+import Mouse from "../assets/Option/mouse.webp";
+import Termite from "../assets/Option/termite.webp";
+import WoodBorer from "../assets/Option/wood.webp";
 
 function PestOptions2() {
     const history = useHistory();

@@ -73,7 +73,7 @@ const Contact = () => {
 
   return (
     <div
-      className="flex flex-col items-center justify-start min-h-screen py-12 px-2 sm:px-6 lg:px-8 relative "
+      className="flex flex-col items-center justify-start py-12 px-2 sm:px-6 lg:px-8 relative mb-0"
     >
       <div className="w-full max-w-lg mx-auto px-4 md:px-4">
         <h2 className="text-base md:text-lg md:text-xl font-bold text-center mt-1 mb-4 tracking-tight">
@@ -85,7 +85,7 @@ const Contact = () => {
         </h2>
         <form
           onSubmit={sendEmail}
-          className="flex flex-col space-y-3 bg-gray-50 rounded-md shadow-md p-3 sm:p-5 border border-gray-300"
+          className="flex flex-col space-y-3 bg-gray-50 rounded-md shadow-md p-3 sm:p-5 border border-gray-300 mb-0"
         >
           <div className="text-green-700 text-lg sm:text-base font-semibold text-center mb-2">
             Get a{" "}
@@ -191,7 +191,7 @@ const Contact = () => {
         </form>
 
         {/* Contact Options: Call and WhatsApp */}
-        <div className="mt-5 grid grid-cols-2 gap-2">
+        <div className="mt-5 grid grid-cols-2 gap-2 mb-0">
           <a
             href="tel:+918010281236"
             className="min-w-0 flex items-center justify-center gap-2 border-2 border-red-600 bg-white text-red-600 font-semibold text-xs sm:text-sm py-1.5 sm:py-2 rounded-md transition duration-200 hover:bg-red-50 w-full"

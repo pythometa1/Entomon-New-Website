@@ -43,7 +43,7 @@ function App() {
   }, []);
 
   return (
-    <div className="bg-gradient-to-br from-green-50 via-white to-green-100 min-h-[40vh] flex flex-col min-h-screen">
+    <div className="bg-gradient-to-br from-green-50  via-white to-green-100 min-h-[40vh] flex flex-col min-h-screen">
       <Router>
         <Header />
         

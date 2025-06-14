@@ -1,4 +1,4 @@
-import React, { useState, Suspense } from "react";
+import React, {  Suspense } from "react";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 
@@ -20,9 +20,9 @@ const locations = [
 ];
 
 const Ant = () => {
-  const [isExpanded, setIsExpanded] = useState(false);
+  
 
-  const toggleReadMore = () => setIsExpanded(!isExpanded);
+  
 
   const scrollToTopBook = () => window.scrollTo({ top: 0, behavior: "smooth" });
 

@@ -1,12 +1,7 @@
 import React from "react";
 
 const HomePage = () => {
-  const scrollToTop = () => {
-    window.scrollTo({
-      top: 5,
-      behavior: "smooth",
-    });
-  };
+ 
 
   const options = [
     {

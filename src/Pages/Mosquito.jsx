@@ -1,4 +1,4 @@
-import React, { Suspense, lazy } from "react";
+import React, { Suspense } from "react";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 

@@ -1,6 +1,6 @@
 import emailjs from "emailjs-com";
 import React, { useState } from "react";
-import PhoneCall from "../assets/Global/telephone.png";
+
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -57,7 +57,7 @@ const Contact = () => {
         window.location.href = "/thankYou";
       })
       .catch((error) => {
-        console.error("Error sending email:", error);
+        console.error("Error sending email Please check:", error);
       })
       .finally(() => {
         setSending(false);

@@ -1,4 +1,4 @@
-import React, { useState, Suspense } from "react";
+import React, { Suspense } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet";
 
@@ -20,7 +20,7 @@ const locations = [
 ];
 
 const BedBug = () => {
-  const [isExpanded, setIsExpanded] = useState(false);
+  
 
   const scrollToBook = () => window.scrollTo({ top: 0, behavior: "smooth" });
 

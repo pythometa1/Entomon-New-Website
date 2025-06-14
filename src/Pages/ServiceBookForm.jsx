@@ -11,9 +11,10 @@ const ServiceBookForm = () => {
   const [formError, setFormError] = useState("");
   const form = useRef();
 
-  const emailServiceID = "service_q4i5zci";
-  const emailTemplateID = "template_pb2lzco";
+  const emailServiceID = "service_ycteqon";
+  const emailTemplateID = "template_hvcfvys";
   const emailUserID = "8j3Jz543CBJTdv4vp";
+
 
   const sendEmail = (e) => {
     e.preventDefault();

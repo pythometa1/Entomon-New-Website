@@ -1,4 +1,3 @@
-import React from "react";
 import { Helmet } from "react-helmet";
 import { useHistory } from "react-router-dom";
 import Ant from "../assets/Option/ant.webp";
@@ -9,7 +8,6 @@ import General from "../assets/Option/general.webp";
 import Mosquito from "../assets/Option/mosquito.webp";
 import Mouse from "../assets/Option/mouse.webp";
 import Termite from "../assets/Option/termite.webp";
-import BgImage from "../assets/Option/cockroach.webp";
 
 const PestOptionsPage = () => {
   let history = useHistory();

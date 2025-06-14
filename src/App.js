@@ -32,6 +32,7 @@ import BookService from "./Pages/ServiceBook";
 import Termite from "./Pages/Termite";
 import Testimonial from "./Pages/Testimonial";
 import ThankYou from "./Pages/ThankYou";
+import Ticket from "./Pages/Ticket";
 
 
 function App() {
@@ -52,6 +53,7 @@ function App() {
           <Switch>
             <Route path="/contact" component={Contact} />
             <Route path="/thankYou" component={ThankYou} />
+             <Route path="/ticket" component={Ticket} />
             <Route path="/" exact component={PestOptionsPage} />
             <Route path="/termite" component={Termite} />
             <Route path="/cockroach" component={Cockroach} />
@@ -86,6 +88,7 @@ function App() {
                 return (
                   <>
                     <BookService />
+                   
                     <HowItsWork />
                     <HomePage />
                     <Testimonial />

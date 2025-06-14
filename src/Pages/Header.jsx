@@ -2,14 +2,13 @@ import {
   IconButton,
   MobileNav,
   Navbar,
-  Typography
 } from "@material-tailwind/react";
 import CallIcon from "@mui/icons-material/Call";
 import EmailIcon from "@mui/icons-material/Email";
-import React, { useEffect, useState, useMemo } from "react"; // Added useMemo for optimization
+import React, { useEffect, useState, useMemo } from "react";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
-import Logo from "../assets/Navbar/logo.webp"; // Replace with your logo path
+import Logo from "../assets/Navbar/logo.webp";
 
 const Header = () => {
   const [openNav, setOpenNav] = useState(false);
@@ -22,7 +21,6 @@ const Header = () => {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  // Memoize the navigation list for optimization
   const navList = useMemo(
     () => (
       <ul className="flex flex-col gap-4 mb-2 mt-2 lg:mb-0 lg:mt-0 lg:flex-row lg:items-center lg:gap-10 xl:gap-16">
@@ -33,7 +31,6 @@ const Header = () => {
             content="Contact us today for a free quote on our professional pest control services. Fast, effective, and affordable pest management for your home or business."
           />
         </Helmet>
-        {/* Phone */}
         <li>
           <a
             href="tel:+918010281236"
@@ -43,7 +40,6 @@ const Header = () => {
             <span>+91 80102 81236</span>
           </a>
         </li>
-        {/* Email */}
         <li>
           <a
             href="mailto:entomon.pestsolution@gmail.com"
@@ -66,28 +62,37 @@ const Header = () => {
           <img
             src={Logo}
             alt="Entomon Pest Solutions"
-            className="w-[50vw] sm:w-auto lg:w-auto h-auto transition-all duration-300"
-            loading="lazy" // Added lazy loading for the logo
+            className="w-[50vw] sm:w-auto lg:w-auto h-auto transition-all duration-200"
+            fetchpriority="high"
+            decoding="async"
           />
         </Link>
 
-        {/* Desktop Nav */}
+        {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center gap-6">
           {navList}
         </div>
 
-        {/* Desktop Contact Button */}
-        <Link
-          to="/contact"
-          className="hidden lg:inline-block px-4 py-2 bg-green-600 text-white font-semibold hover:bg-green-700 transition-all duration-200 shadow-sm hover:shadow-md text-sm"
-        >
-          Contact Us
-        </Link>
+        {/* Desktop Buttons */}
+        <div className="hidden lg:flex gap-4 items-center">
+          <Link
+            to="/contact"
+            className="px-4 py-2 bg-green-600 text-white font-semibold hover:bg-green-700 transition-all duration-200 shadow-sm hover:shadow-md text-sm"
+          >
+            Contact Us
+          </Link>
+          <Link
+            to="/ticket"
+            className="px-4 py-2 bg-blue-600 text-white font-semibold hover:bg-blue-700 transition-all duration-200 shadow-sm hover:shadow-md text-sm"
+          >
+            Raise Ticket
+          </Link>
+        </div>
 
         {/* Mobile Nav Toggle */}
         <IconButton
           variant="text"
-          className="ml-auto h-8 w-8 text-inherit hover:bg-transparent focus:bg-transparent active:bg-transparent lg:hidden"
+          className="ml-auto h-8 w-8 text-inherit lg:hidden"
           ripple={false}
           onClick={() => setOpenNav(!openNav)}
         >
@@ -124,15 +129,21 @@ const Header = () => {
         </IconButton>
       </div>
 
-      {/* Mobile Nav */}
+      {/* Mobile Navigation */}
       <MobileNav open={openNav}>
-        <div className="px-2 py-4 flex flex-col space-y-4 bg-gray-50 mt-2 overflow-hidden max-w-full">
+        <div className="px-2 py-4 flex flex-col space-y-4 bg-gray-50 mt-2 max-w-full">
           {navList}
           <Link
             to="/contact"
-            className="w-full text-center px-4 py-2 bg-green-600 text-white font-semibold hover:bg-green-700 transition-all duration-200 shadow-sm hover:shadow-md text-base"
+            className="w-full text-center px-4 py-2 bg-green-600 text-white font-semibold rounded-lg hover:bg-green-700 transition-all duration-200 shadow-sm text-base"
           >
             Contact Us
+          </Link>
+          <Link
+            to="/ticket"
+            className="w-full text-center px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-all duration-200 shadow-sm text-base"
+          >
+            Raise Ticket
           </Link>
         </div>
       </MobileNav>

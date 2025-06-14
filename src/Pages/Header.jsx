@@ -62,11 +62,18 @@ const Header = () => {
           <img
             src={Logo}
             alt="Entomon Pest Solutions"
+              width={200}
+              height={61}
+              loading="eager"
             className="w-[50vw] sm:w-auto lg:w-auto h-auto transition-all duration-200"
             fetchpriority="high"
             decoding="async"
           />
         </Link>
+
+
+
+
 
         {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center gap-6">

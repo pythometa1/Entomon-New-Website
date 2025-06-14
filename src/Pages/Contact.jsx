@@ -1,7 +1,6 @@
 import emailjs from "emailjs-com";
 import React, { useState } from "react";
-import PhoneCall from "../assets/Global/telephone.png";
-
+import PhoneCall from "../assets/Global/telephone.webp";
 const Contact = () => {
   const [formData, setFormData] = useState({
     name: "",

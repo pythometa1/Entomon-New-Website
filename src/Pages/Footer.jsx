@@ -104,7 +104,7 @@ const Footer = () => {
               </a>
             </div>
           </address>
-          {/* Payment image removed */}
+       
         </div>
       </div>
       <div className="text-center mt-6 text-green-600 text-xs tracking-wide">

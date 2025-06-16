@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.c6c44e04.css",
-    "main.js": "/static/js/main.b10f46f5.js",
+    "main.css": "/static/css/main.f789f1e7.css",
+    "main.js": "/static/js/main.ad0ff1a2.js",
     "static/media/c4.webp": "/static/media/c4.84e61e5ca5ac88386e02.webp",
     "static/media/c3.webp": "/static/media/c3.8857bcf7c00b8594be62.webp",
     "static/media/havefun.webp": "/static/media/havefun.ccc82dab1982d063c95c.webp",
@@ -9,8 +9,8 @@
     "static/media/c2.webp": "/static/media/c2.7080744838d368a13f26.webp",
     "static/media/cockroach.webp": "/static/media/cockroach.18dd823814f652324f7d.webp",
     "static/media/c6.webp": "/static/media/c6.413781a02da3e178a54e.webp",
-    "static/media/telephone.png": "/static/media/telephone.ad224c26c2e5c6ca7ea3.png",
     "static/media/1.webp": "/static/media/1.7679cb88867cf74497a4.webp",
+    "static/media/telephone.webp": "/static/media/telephone.41c8a785643e01fd9a4c.webp",
     "static/media/2.webp": "/static/media/2.d889247d431429bedf65.webp",
     "static/media/logo.webp": "/static/media/logo.8583570e5d3e7c2de59b.webp",
     "static/media/termite.webp": "/static/media/termite.10e4887a427d97f92f59.webp",
@@ -22,11 +22,11 @@
     "static/media/ant.webp": "/static/media/ant.c6b446d28da7f0a5564f.webp",
     "static/media/general.webp": "/static/media/general.75e0752b37c49357bfcb.webp",
     "static/media/mouse.webp": "/static/media/mouse.53d0098a48944867ffbe.webp",
-    "main.c6c44e04.css.map": "/static/css/main.c6c44e04.css.map",
-    "main.b10f46f5.js.map": "/static/js/main.b10f46f5.js.map"
+    "main.f789f1e7.css.map": "/static/css/main.f789f1e7.css.map",
+    "main.ad0ff1a2.js.map": "/static/js/main.ad0ff1a2.js.map"
   },
   "entrypoints": [
-    "static/css/main.c6c44e04.css",
-    "static/js/main.b10f46f5.js"
+    "static/css/main.f789f1e7.css",
+    "static/js/main.ad0ff1a2.js"
   ]
 }

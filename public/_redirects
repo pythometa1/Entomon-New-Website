@@ -1,0 +1,11 @@
+# Redirects for proper content type serving
+/sitemap.xml /sitemap.xml 200
+/robots.txt /robots.txt 200
+
+# Force XML content type for sitemap
+/sitemap.xml
+  Content-Type: application/xml
+
+# Force text content type for robots
+/robots.txt
+  Content-Type: text/plain 

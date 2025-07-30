@@ -29,6 +29,7 @@ import PestOptionsPage from "./Pages/PestOptionsPage";
 import FAQSpecificLocationPune from "./Pages/Pune/FAQSpecificLocationPune";
 import FAQsPune from "./Pages/Pune/FAQsPune";
 import BanerPestControl from "./Pages/Pune/BanerPestControl";
+import Sitemap from "./Pages/Sitemap";
 import BookService from "./Pages/ServiceBook";
 import Termite from "./Pages/Termite";
 import Testimonial from "./Pages/Testimonial";
@@ -67,6 +68,7 @@ function App() {
             <Route path="/pune/baner" component={BanerPestControl} />
             <Route path="/pune/:location" component={FAQSpecificLocationPune} />
             <Route path="/mumbai/:location" component={FAQSpecificLocationMumbai} />
+            <Route path="/sitemap.xml" component={Sitemap} />
             <Route path="/ter/:location" component={FAQSTermiteSpecificLocation} />
             <Route path="/cock/:location" component={FAQSCockSpecifiLocation} />
             <Route path="/mos/:location" component={FAQSMosSpecifiLocation} />

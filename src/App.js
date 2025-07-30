@@ -28,6 +28,7 @@ import FAQSpecificLocationMumbai from "./Pages/Mumbai/FAQSpecificLocationMumbai"
 import PestOptionsPage from "./Pages/PestOptionsPage";
 import FAQSpecificLocationPune from "./Pages/Pune/FAQSpecificLocationPune";
 import FAQsPune from "./Pages/Pune/FAQsPune";
+import BanerPestControl from "./Pages/Pune/BanerPestControl";
 import BookService from "./Pages/ServiceBook";
 import Termite from "./Pages/Termite";
 import Testimonial from "./Pages/Testimonial";
@@ -63,6 +64,7 @@ function App() {
             <Route path="/bedbug" component={BedBug} />
             <Route path="/sanitization" component={General} />
             <Route path="/fleafly" component={Fly} />
+            <Route path="/pune/baner" component={BanerPestControl} />
             <Route path="/pune/:location" component={FAQSpecificLocationPune} />
             <Route path="/mumbai/:location" component={FAQSpecificLocationMumbai} />
             <Route path="/ter/:location" component={FAQSTermiteSpecificLocation} />
@@ -103,6 +105,7 @@ function App() {
         </main>
         <Footer />
       </Router>
+      
     </div>
   );
 }

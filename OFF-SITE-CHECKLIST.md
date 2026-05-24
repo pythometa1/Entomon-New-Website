@@ -12,11 +12,11 @@ The code work for Weeks 1–7 of the plan is complete (655 prerendered pages, al
   - `.env.local` (local dev)
   - Vercel → Project → Settings → Environment Variables (production)
 - [ ] **Set up reCAPTCHA v3** at https://www.google.com/recaptcha/admin and paste the keys into `.env.local` (`NEXT_PUBLIC_RECAPTCHA_SITE_KEY`, `RECAPTCHA_SECRET_KEY`). The booking form has a honeypot but reCAPTCHA closes the rest of the gap.
-- [ ] **Connect v2 to Vercel** as a new project. Point the production domain `entomonpestsolutions.com` at it. Keep v1 deployed under a `v1.entomonpestsolutions.com` subdomain for 30 days as a safety rollback.
+- [ ] **Connect v2 to Vercel** as a new project. Point the production domain `www.entomonpestcontrol.com` at it. Keep v1 deployed under a `v1.www.entomonpestcontrol.com` subdomain for 30 days as a safety rollback.
 - [ ] **Confirm 301s land properly** with `curl -I`:
   ```bash
   for path in /termite /cockroach /mosquito /mouse /ant /bedbug /sanitization /fleafly /ter/baner-pune /cock/aundh-pune /mumbai/andheri /thankYou; do
-    curl -sI "https://entomonpestsolutions.com$path" | grep -E '^(HTTP|Location):'
+    curl -sI "https://www.entomonpestcontrol.com$path" | grep -E '^(HTTP|Location):'
     echo "---"
   done
   ```
@@ -24,8 +24,8 @@ The code work for Weeks 1–7 of the plan is complete (655 prerendered pages, al
 
 ## Week 8 — Search Console submission
 
-- [ ] In Google Search Console for `entomonpestsolutions.com`:
-  - [ ] Submit the new sitemap: `https://entomonpestsolutions.com/sitemap.xml`
+- [ ] In Google Search Console for `www.entomonpestcontrol.com`:
+  - [ ] Submit the new sitemap: `https://www.entomonpestcontrol.com/sitemap.xml`
   - [ ] Watch **Coverage** report for 7 days. Expect ~655 URLs discovered. Day-1 status "Crawled - currently not indexed" is fine for new pages.
   - [ ] Use **URL Inspection** to manually request indexing for the 10 highest-priority pages:
     - `/`

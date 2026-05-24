@@ -2,7 +2,7 @@ export const SITE = {
   name: "Entomon Pest Solutions",
   legalName: "Entomon Pest Solutions Pvt Ltd",
   tagline: "Govt-Licensed Pest Control in Pune since 2019",
-  url: "https://entomonpestsolutions.com",
+  url: "https://www.entomonpestcontrol.com",
   locale: "en_IN",
 
   phone: "+918010281236",

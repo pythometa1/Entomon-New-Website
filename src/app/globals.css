@@ -2,26 +2,78 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), "Roboto", sans-serif;
+  color: #010208;
+  background: #ffffff;
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+}
+
+.prose-entomon {
+  color: rgb(15 23 42 / 0.85);
+  line-height: 1.7;
+  font-size: 1rem;
+}
+.prose-entomon > * + * {
+  margin-top: 1.25rem;
+}
+.prose-entomon h2 {
+  font-family: var(--font-orbitron), sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f4d39;
+  margin-top: 2.5rem;
+}
+.prose-entomon h3 {
+  font-family: var(--font-orbitron), sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #2D6A4F;
+  margin-top: 2rem;
+}
+.prose-entomon a {
+  color: #1f4d39;
+  text-decoration: underline;
+}
+.prose-entomon ul,
+.prose-entomon ol {
+  padding-left: 1.5rem;
+}
+.prose-entomon ul { list-style: disc; }
+.prose-entomon ol { list-style: decimal; }
+.prose-entomon li + li { margin-top: 0.5rem; }
+.prose-entomon strong { color: #1f4d39; }
+.prose-entomon code {
+  background: #f0f9f4;
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+  font-size: 0.9em;
+}
+.prose-entomon table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+.prose-entomon th,
+.prose-entomon td {
+  border: 1px solid #dcf1e3;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  font-size: 0.95rem;
+}
+.prose-entomon th { background: #f0f9f4; color: #1f4d39; }
+.prose-entomon blockquote {
+  border-left: 4px solid #2D6A4F;
+  background: #f0f9f4;
+  padding: 0.75rem 1rem;
+  font-style: italic;
 }

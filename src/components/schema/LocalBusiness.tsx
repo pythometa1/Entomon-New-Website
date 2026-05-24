@@ -1,11 +1,12 @@
 import { SITE } from "@/data/site";
-import type { Locality } from "@/data/loader";
+import { REVIEWS, type Locality, type Review } from "@/data/loader";
 import { JsonLd } from "./JsonLd";
 
 interface LocalBusinessSchemaProps {
   locality?: Locality;
   rating?: number;
   reviewCount?: number;
+  reviews?: Review[];
 }
 
 /**
@@ -17,6 +18,7 @@ export function LocalBusinessSchema({
   locality,
   rating = SITE.googleRating,
   reviewCount = SITE.reviewCount,
+  reviews = REVIEWS.slice(0, 5),
 }: LocalBusinessSchemaProps = {}) {
   const geo = locality
     ? { lat: locality.lat, lng: locality.lng }
@@ -93,6 +95,20 @@ export function LocalBusinessSchema({
                 worstRating: 1,
               }
             : undefined,
+        review: reviews.length
+          ? reviews.map((r) => ({
+              "@type": "Review",
+              author: { "@type": "Person", name: r.author },
+              datePublished: r.date,
+              reviewBody: r.body,
+              reviewRating: {
+                "@type": "Rating",
+                ratingValue: r.rating,
+                bestRating: 5,
+                worstRating: 1,
+              },
+            }))
+          : undefined,
         sameAs: [
           SITE.social.facebook,
           SITE.social.instagram,

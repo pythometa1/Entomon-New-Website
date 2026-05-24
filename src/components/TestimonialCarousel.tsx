@@ -1,24 +1,26 @@
 import { Star } from "lucide-react";
 import { REVIEWS } from "@/data/loader";
-import { ReviewListSchema } from "@/components/schema/Review";
 
 interface TestimonialCarouselProps {
   title?: string;
   limit?: number;
-  emitSchema?: boolean;
 }
 
+/**
+ * Visible-only review carousel. Review schema is emitted from the
+ * LocalBusinessSchema's `review` array instead — Google's 2019 policy
+ * disallows self-serving standalone Review JSON-LD aimed at one's own
+ * LocalBusiness, so we embed reviews inside the business markup.
+ */
 export function TestimonialCarousel({
   title = "What our Pune customers say",
   limit = 8,
-  emitSchema = true,
 }: TestimonialCarouselProps) {
   const list = REVIEWS.slice(0, limit);
   if (!list.length) return null;
 
   return (
     <section className="container mx-auto py-12">
-      {emitSchema ? <ReviewListSchema reviews={list} /> : null}
       <h2 className="font-primary text-2xl sm:text-3xl font-bold text-brand-700 mb-6">
         {title}
       </h2>

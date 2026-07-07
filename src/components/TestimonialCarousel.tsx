@@ -1,4 +1,7 @@
-import { Star } from "lucide-react";
+"use client";
+
+import { ChevronLeft, ChevronRight, Quote, Star } from "lucide-react";
+import { useState } from "react";
 import { REVIEWS } from "@/data/loader";
 
 interface TestimonialCarouselProps {
@@ -13,43 +16,73 @@ interface TestimonialCarouselProps {
  * LocalBusiness, so we embed reviews inside the business markup.
  */
 export function TestimonialCarousel({
-  title = "What our Pune customers say",
+  title,
   limit = 8,
 }: TestimonialCarouselProps) {
   const list = REVIEWS.slice(0, limit);
-  if (!list.length) return null;
+  const [i, setI] = useState(0);
+  const total = list.length;
+  if (!total) return null;
+  const t = list[i];
 
   return (
     <section className="container mx-auto py-12">
-      <h2 className="font-primary text-2xl sm:text-3xl font-bold text-brand-700 mb-6">
-        {title}
-      </h2>
-      <div className="flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory">
-        {list.map((r) => (
-          <article
-            key={`${r.author}-${r.date}`}
-            className="snap-start min-w-[280px] sm:min-w-[320px] flex-shrink-0 bg-white rounded-lg border border-brand-100 p-4 shadow-primary"
-          >
-            <div className="flex items-center gap-1 text-yellow-500">
-              {Array.from({ length: r.rating }).map((_, i) => (
-                <Star key={i} size={14} fill="currentColor" stroke="none" />
-              ))}
-            </div>
-            <p className="mt-2 text-sm text-body/80 leading-relaxed">
-              “{r.body}”
+      {title ? (
+        <h2 className="font-primary text-2xl sm:text-3xl font-bold text-brand-700 mb-6">
+          {title}
+        </h2>
+      ) : null}
+
+      <div className="relative overflow-hidden rounded-3xl border border-brand-100 bg-white p-8 sm:p-12">
+        <Quote className="absolute right-6 top-6 h-16 w-16 text-accent/30" fill="currentColor" strokeWidth={0} />
+        <div className="relative">
+          <div className="flex gap-1 text-accent">
+            {Array.from({ length: t.rating }).map((_, idx) => (
+              <Star key={idx} size={20} fill="currentColor" strokeWidth={0} />
+            ))}
+          </div>
+          <p className="mt-6 max-w-3xl font-primary text-xl leading-relaxed text-body text-balance sm:text-2xl">
+            &ldquo;{t.body}&rdquo;
+          </p>
+          <div className="mt-6">
+            <p className="font-semibold text-body">{t.author}</p>
+            <p className="text-sm text-body/60">
+              {t.locality
+                ? t.locality.charAt(0).toUpperCase() + t.locality.slice(1).replace(/-/g, " ")
+                : ""}
             </p>
-            <footer className="mt-3 text-xs">
-              <span className="font-semibold text-brand-700">{r.author}</span>
-              <span className="text-body/60">
-                {" "}
-                · {new Date(r.date).toLocaleDateString("en-IN", {
-                  month: "short",
-                  year: "numeric",
-                })}
-              </span>
-            </footer>
-          </article>
-        ))}
+          </div>
+        </div>
+        <div className="mt-8 flex items-center justify-between">
+          <div className="flex gap-1.5">
+            {list.map((_, idx) => (
+              <button
+                key={idx}
+                aria-label={`Go to testimonial ${idx + 1}`}
+                onClick={() => setI(idx)}
+                className={`h-1.5 rounded-full transition-all ${
+                  idx === i ? "w-8 bg-brand-500" : "w-1.5 bg-brand-100"
+                }`}
+              />
+            ))}
+          </div>
+          <div className="flex gap-2">
+            <button
+              aria-label="Previous"
+              onClick={() => setI((v) => (v - 1 + total) % total)}
+              className="grid h-10 w-10 place-items-center rounded-full border border-brand-100 hover:bg-cream"
+            >
+              <ChevronLeft size={16} />
+            </button>
+            <button
+              aria-label="Next"
+              onClick={() => setI((v) => (v + 1) % total)}
+              className="grid h-10 w-10 place-items-center rounded-full border border-brand-100 hover:bg-cream"
+            >
+              <ChevronRight size={16} />
+            </button>
+          </div>
+        </div>
       </div>
     </section>
   );

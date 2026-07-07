@@ -59,7 +59,7 @@ If you see **any one** of signs 1, 3, 4, or 7 — book a free inspection immedia
 
 If you see signs 2, 5, or 6 but no other signs — book a check-up. The earlier we catch it, the smaller the treatment.
 
-Entomon's anti-termite treatment for Pune homes starts at **₹1,499 per BHK** and carries a **5-year warranty** — meaning if termites return to any treated area within 5 years, we re-treat free of cost.
+Entomon's anti-termite treatment for Pune homes comes with a real re-service guarantee — if termites return to any treated area within your service window, we re-treat it free of cost.
 
 ## Book a free Pune termite inspection
 

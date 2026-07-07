@@ -35,21 +35,6 @@ export function ServiceSchema({ service, locality }: ServiceSchemaProps) {
           "@type": locality ? "Place" : "City",
           name: areaName,
         },
-        offers: {
-          "@type": "Offer",
-          priceCurrency: SITE.currency,
-          price: service.priceFrom,
-          priceSpecification: {
-            "@type": "UnitPriceSpecification",
-            price: service.priceFrom,
-            priceCurrency: SITE.currency,
-            unitText: service.priceUnit,
-          },
-          availability: "https://schema.org/InStock",
-          url: locality
-            ? `${SITE.url}/pune/${locality.slug}/${service.slug}`
-            : `${SITE.url}/services/${service.slug}`,
-        },
       }}
     />
   );

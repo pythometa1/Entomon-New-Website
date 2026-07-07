@@ -2,13 +2,23 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { CheckCircle2, AlertTriangle, Clock, Shield } from "lucide-react";
+import {
+  ArrowRight,
+  Building2,
+  CheckCircle2,
+  Clock,
+  FileCheck2,
+  FlaskConical,
+  Home,
+  MessageCircle,
+  Phone,
+} from "lucide-react";
 import { Breadcrumb } from "@/components/Breadcrumb";
-import { TrustBar } from "@/components/TrustBar";
-import { PricingTable } from "@/components/PricingTable";
 import { LocalityGrid } from "@/components/LocalityGrid";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { FAQAccordion } from "@/components/FAQAccordion";
+import { CTASection } from "@/components/CTASection";
+import { BookingForm } from "@/components/BookingForm";
 import { ServiceSchema } from "@/components/schema/Service";
 import { LocalBusinessSchema } from "@/components/schema/LocalBusiness";
 import {
@@ -33,20 +43,8 @@ export function generateMetadata({ params }: ServicePageProps): Metadata {
   const service = getService(params.service);
   if (!service) return {};
 
-  const warrantyHook =
-    service.warrantyMonths >= 12
-      ? ` | ${service.warrantyMonths / 12}-Yr Warranty`
-      : service.warrantyMonths > 0
-      ? ` | ${service.warrantyMonths}-Day Callback`
-      : "";
-
-  const title = `${service.name} in Pune${warrantyHook} | ₹${service.priceFrom.toLocaleString(
-    "en-IN"
-  )} — Entomon`;
-
-  const description = `Govt-licensed ${service.name.toLowerCase()} in Pune from ₹${service.priceFrom.toLocaleString(
-    "en-IN"
-  )} ${service.priceUnit}. ${service.tagline}. Free inspection. Call ${SITE.phoneDisplay}.`;
+  const title = `${service.name} in Pune — Entomon`;
+  const description = `Govt-licensed ${service.name.toLowerCase()} in Pune. ${service.tagline}. Free inspection. Call ${SITE.phoneDisplay}.`;
 
   return {
     title,
@@ -72,6 +70,7 @@ export default function ServicePage({ params }: ServicePageProps) {
   }));
 
   const reviews = getReviewsForService(service.slug);
+  const others = SERVICES.filter((s) => s.slug !== service.slug).slice(0, 3);
 
   return (
     <>
@@ -86,130 +85,166 @@ export default function ServicePage({ params }: ServicePageProps) {
         ]}
       />
 
-      <section className="container mx-auto pt-8 pb-12">
-        <div className="grid md:grid-cols-[1fr_220px] gap-8 items-start">
-          <div>
-            <h1 className="font-primary text-3xl sm:text-4xl font-bold text-brand-700">
-              {service.name} Services in Pune
-            </h1>
-            <p className="mt-4 text-lg text-body/80">{service.tagline}</p>
-            <p className="mt-3 text-body/70">
-              Entomon&apos;s {service.shortName.toLowerCase()} treatment in Pune
-              starts at ₹{service.priceFrom.toLocaleString("en-IN")} {service.priceUnit}.
-              We use {service.treatmentMethod.toLowerCase()} with{" "}
-              {service.chemicalsUsed.slice(0, 2).join(" and ")} —
-              CIB&amp;RC-registered formulations safe for residential use.
-              {service.warrantyMonths >= 12
-                ? ` Every treatment carries a ${service.warrantyMonths / 12}-year warranty.`
-                : service.warrantyMonths > 0
-                ? ` Every treatment includes a ${service.warrantyMonths}-day free-callback guarantee.`
-                : ""}
-            </p>
-
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a
-                href={telLink}
-                className="inline-flex items-center gap-2 rounded-md bg-brand-500 px-5 py-3 font-semibold text-white shadow-primary hover:bg-brand-700 transition"
-              >
-                Book Inspection — Call {SITE.phoneDisplay}
-              </a>
-              <a
-                href={whatsappLink(
-                  `Hi Entomon, I need ${service.name} in Pune. Please share a quote.`
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md border-2 border-brand-500 bg-white px-5 py-3 font-semibold text-brand-700 hover:bg-brand-50 transition"
-              >
-                WhatsApp for Quote
-              </a>
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-brand text-white">
+        <div
+          aria-hidden
+          className="absolute -right-24 top-1/2 h-96 w-96 -translate-y-1/2 rounded-full bg-accent/20 blur-3xl"
+        />
+        <div className="relative container mx-auto py-20 sm:py-24">
+          <div className="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+            <div>
+              <div className="inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm">
+                <div className="relative h-8 w-8">
+                  <Image src={service.icon} alt="" aria-hidden fill sizes="32px" className="object-contain" />
+                </div>
+                <span className="font-medium">{service.name}</span>
+              </div>
+              <h1 className="mt-5 font-primary text-4xl font-bold text-balance sm:text-5xl">
+                {service.name} Services in Pune
+              </h1>
+              <p className="mt-5 max-w-2xl text-lg text-white/90">
+                {service.tagline}
+              </p>
+              <p className="mt-3 max-w-2xl text-white/75">
+                Entomon&apos;s {service.shortName.toLowerCase()} treatment in
+                Pune uses {service.treatmentMethod.toLowerCase()} with
+                CIB&amp;RC-registered formulations safe for residential use.
+                If pests return within your service window, we come back and
+                re-treat at no extra charge.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-medium text-brand-700 hover:opacity-90"
+                >
+                  Book inspection <ArrowRight size={16} />
+                </Link>
+                <a
+                  href={whatsappLink(
+                    `Hi Entomon, I need ${service.name} in Pune. Please share a quote.`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 text-sm font-medium hover:bg-white/10"
+                >
+                  <MessageCircle size={16} /> WhatsApp
+                </a>
+                <a
+                  href={telLink}
+                  className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 text-sm font-medium hover:bg-white/10"
+                >
+                  <Phone size={16} /> Call
+                </a>
+              </div>
             </div>
-          </div>
-
-          <div className="bg-brand-50 border border-brand-100 rounded-lg p-4">
-            <Image
-              src={service.icon}
-              alt={`${service.name} in Pune`}
-              width={200}
-              height={200}
-              className="mx-auto"
-            />
-            <dl className="mt-4 text-xs text-body/70 space-y-2">
-              <div className="flex justify-between">
-                <dt>From</dt>
-                <dd className="font-semibold text-brand-700">
-                  ₹{service.priceFrom.toLocaleString("en-IN")} {service.priceUnit}
-                </dd>
+            <div className="flex flex-col gap-4">
+              <div className="relative mx-auto h-48 w-48 rounded-3xl bg-white/[0.06] p-4 ring-1 ring-white/10 backdrop-blur-sm sm:h-56 sm:w-56">
+                <Image
+                  src={service.icon}
+                  alt={service.name}
+                  fill
+                  sizes="224px"
+                  className="object-contain p-4"
+                />
               </div>
-              <div className="flex justify-between">
-                <dt>Duration</dt>
-                <dd className="font-semibold">{service.durationMinutes} min</dd>
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-1">
+                <FactCard
+                  icon={
+                    service.segments.includes("commercial") &&
+                    !service.segments.includes("residential")
+                      ? Building2
+                      : Home
+                  }
+                  label="Best for"
+                  value={service.segments
+                    .map((s) => s[0].toUpperCase() + s.slice(1))
+                    .join(" & ")}
+                />
+                <FactCard icon={Clock} label="Duration" value={`${service.durationMinutes} min`} />
+                <FactCard icon={FlaskConical} label="Chemicals" value="CIB&RC-approved, low-odour" />
               </div>
-              <div className="flex justify-between">
-                <dt>Warranty</dt>
-                <dd className="font-semibold">
-                  {service.warrantyMonths >= 12
-                    ? `${service.warrantyMonths / 12} year${service.warrantyMonths === 12 ? "" : "s"}`
-                    : service.warrantyMonths > 0
-                    ? `${service.warrantyMonths} days callback`
-                    : "—"}
-                </dd>
-              </div>
-            </dl>
+            </div>
           </div>
         </div>
       </section>
 
-      <TrustBar />
-
-      <section className="container mx-auto py-12 grid md:grid-cols-2 gap-8">
-        <div>
-          <h2 className="font-primary text-2xl font-bold text-brand-700 flex items-center gap-2">
-            <AlertTriangle size={22} className="text-brand-500" /> Common signs of {service.pestType} infestation
-          </h2>
-          <ul className="mt-4 space-y-2 text-body/80">
-            {service.commonSigns.map((sign, i) => (
-              <li key={i} className="flex items-start gap-2">
-                <CheckCircle2 size={18} className="mt-0.5 text-brand-500 shrink-0" />
-                <span>{sign}</span>
+      {/* Signs */}
+      <section className="container mx-auto py-16">
+        <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr]">
+          <div>
+            <p className="font-primary text-xs uppercase tracking-[0.2em] text-accent">
+              Signs to watch for
+            </p>
+            <h2 className="mt-3 font-primary text-3xl font-bold text-brand-700">
+              How to spot {service.pestType.toLowerCase()} infestation
+            </h2>
+            <p className="mt-4 text-body/70">
+              Any one of these signs means it&apos;s time to book an
+              inspection. Early treatment saves time, damage and money.
+            </p>
+          </div>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {service.commonSigns.map((sign) => (
+              <li key={sign} className="bento-card flex items-start gap-3 p-5">
+                <CheckCircle2 size={20} className="mt-0.5 shrink-0 text-brand-500" />
+                <span className="text-sm text-body">{sign}</span>
               </li>
             ))}
           </ul>
         </div>
-        <div>
-          <h2 className="font-primary text-2xl font-bold text-brand-700 flex items-center gap-2">
-            <Clock size={22} className="text-brand-500" /> Our 3-step treatment process
+      </section>
+
+      {/* Process */}
+      <section className="bg-cream py-16">
+        <div className="container mx-auto">
+          <p className="font-primary text-xs uppercase tracking-[0.2em] text-accent">
+            Our process
+          </p>
+          <h2 className="mt-3 font-primary text-3xl font-bold text-brand-700">
+            How the treatment works
           </h2>
-          <ol className="mt-4 space-y-3 text-body/80">
+          <ol className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
             {service.process.map((step, i) => (
-              <li key={i} className="flex items-start gap-3">
-                <span className="shrink-0 w-7 h-7 rounded-full bg-brand-500 text-white font-bold flex items-center justify-center">
-                  {i + 1}
-                </span>
-                <span>{step}</span>
+              <li key={step} className="bento-card p-6">
+                <div className="font-primary text-3xl font-bold text-accent">
+                  0{i + 1}
+                </div>
+                <p className="mt-3 text-sm text-body/80">{step}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="container mx-auto pb-12">
-        <h2 className="font-primary text-2xl font-bold text-brand-700 flex items-center gap-2">
-          <Shield size={22} className="text-brand-500" /> Chemicals &amp; safety
-        </h2>
-        <p className="mt-3 text-body/80 max-w-3xl">
-          We use {service.chemicalsUsed.join(", ")} — all CIB&amp;RC-registered
-          for residential application. {service.treatmentMethod} is the most
-          effective protocol for {service.pestType.toLowerCase()} in Indian
-          conditions. Your technician will share specific re-entry and pet/child
-          safety guidance before starting treatment.
-        </p>
+      {/* Chemicals, documentation & quick quote */}
+      <section className="container mx-auto py-16">
+        <div className="grid gap-6 lg:grid-cols-[1fr_1.1fr] lg:items-start">
+          <div className="grid gap-4">
+            <div className="bento-card p-8">
+              <FlaskConical size={24} className="text-brand-700" />
+              <h3 className="mt-4 font-primary text-xl font-semibold text-body">
+                Chemicals used
+              </h3>
+              <p className="mt-2 text-sm text-body/70">
+                All actives are CIB&amp;RC-registered, professional-grade
+                formulations approved for residential application.
+              </p>
+            </div>
+            <div className="bento-card p-8">
+              <FileCheck2 size={24} className="text-brand-700" />
+              <h3 className="mt-4 font-primary text-xl font-semibold text-body">
+                Documentation
+              </h3>
+              <p className="mt-2 text-sm text-body/70">
+                A detailed treatment report is shared after every visit — you
+                can pass it on to owners, lenders or auditors as needed.
+              </p>
+            </div>
+          </div>
+          <BookingForm defaultService={service.name} />
+        </div>
       </section>
-
-      <PricingTable
-        title={`${service.name} Prices in Pune`}
-        caption={`Prices for ${service.name.toLowerCase()} by property size. All figures in INR, exclusive of 18% GST.`}
-      />
 
       <LocalityGrid
         title={`${service.name} — Pune Areas We Cover`}
@@ -224,35 +259,58 @@ export default function ServicePage({ params }: ServicePageProps) {
       ) : null}
 
       {faqItems.length ? (
-        <FAQAccordion
-          title={`${service.name} FAQs`}
-          items={faqItems}
-        />
+        <section className="container mx-auto max-w-4xl pb-16">
+          <h2 className="font-primary text-3xl font-bold text-brand-700">
+            {service.name} FAQs
+          </h2>
+          <div className="mt-6">
+            <FAQAccordion items={faqItems} bare />
+          </div>
+        </section>
       ) : null}
 
-      <section className="container mx-auto py-12">
+      {/* Related services */}
+      <section className="container mx-auto pb-8">
         <h2 className="font-primary text-2xl font-bold text-brand-700">
-          Related services
+          Other services you might need
         </h2>
-        <div className="mt-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-          {SERVICES.filter((s) => s.slug !== service.slug)
-            .slice(0, 4)
-            .map((s) => (
-              <Link
-                key={s.slug}
-                href={`/services/${s.slug}`}
-                className="block rounded-md border border-brand-100 bg-white p-3 hover:border-brand-500 hover:bg-brand-50 transition"
-              >
-                <div className="font-semibold text-brand-700 text-sm">
-                  {s.name}
-                </div>
-                <div className="text-xs text-body/60">
-                  from ₹{s.priceFrom.toLocaleString("en-IN")}
-                </div>
-              </Link>
-            ))}
+        <div className="mt-6 grid gap-4 sm:grid-cols-3">
+          {others.map((o) => (
+            <Link key={o.slug} href={`/services/${o.slug}`} className="bento-card group p-6">
+              <div className="relative h-14 w-14">
+                <Image src={o.icon} alt="" aria-hidden fill sizes="56px" className="object-contain" />
+              </div>
+              <h3 className="mt-3 font-primary text-lg font-semibold text-body">{o.name}</h3>
+              <p className="mt-1 line-clamp-2 text-sm text-body/70">{o.tagline}</p>
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-brand-700">
+                Read more <ArrowRight size={16} className="transition group-hover:translate-x-0.5" />
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
+
+      <CTASection title={`Ready to book ${service.name.toLowerCase()}?`} />
     </>
+  );
+}
+
+function FactCard({
+  icon: Icon,
+  label,
+  value,
+}: {
+  icon: typeof Clock;
+  label: string;
+  value: string;
+}) {
+  return (
+    <div className="rounded-2xl border border-white/15 bg-white/5 p-5 backdrop-blur">
+      <div className="flex items-center gap-2 text-xs uppercase tracking-widest text-accent">
+        <Icon size={16} />
+        {label}
+      </div>
+      <p className="mt-2 font-medium">{value}</p>
+    </div>
   );
 }

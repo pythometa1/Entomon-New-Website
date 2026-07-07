@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { MapPin, Mail, Phone } from "lucide-react";
 import { SITE } from "@/data/site";
@@ -23,21 +24,33 @@ const YoutubeIcon = (props: React.SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
-const FOOTER_LOCALITY_COUNT = 20;
+const FOOTER_LOCALITY_COUNT = 5;
 
 export function Footer() {
   const footerLocalities = LOCALITIES.slice(0, FOOTER_LOCALITY_COUNT);
   return (
-    <footer className="bg-brand-50 border-t border-brand-100 mt-12">
-      <div className="container mx-auto py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8 text-sm">
+    <footer className="bg-brand text-white mt-12">
+      <div className="container mx-auto py-14 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8 text-sm">
         <div className="md:col-span-2">
-          <h2 className="font-primary text-lg font-bold text-brand-700">
-            {SITE.legalName}
-          </h2>
-          <p className="mt-2 text-body/70 max-w-md">
+          <div className="flex items-center gap-3">
+            <span className="grid h-20 w-20 shrink-0 place-items-center rounded-2xl bg-white/10 p-2 ring-1 ring-white/15">
+              <Image
+                src="/images/Navbar/logo-mark.png"
+                alt=""
+                aria-hidden
+                width={415}
+                height={415}
+                className="h-full w-full object-contain"
+              />
+            </span>
+            <h2 className="font-primary text-xl font-bold text-white">
+              {SITE.legalName}
+            </h2>
+          </div>
+          <p className="mt-2 text-white/70 max-w-md">
             Govt-licensed pest control in Pune since {SITE.founded}. Termite,
-            cockroach, bed bug, mosquito, rodent and sanitization services with
-            up to a 5-year warranty.
+            cockroach, bed bug, mosquito, rodent and sanitization services —
+            with a real re-service guarantee if pests come back.
           </p>
           <div className="mt-4 flex items-center gap-3">
             <a
@@ -45,7 +58,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
-              className="p-2 rounded-full bg-white text-brand-700 hover:bg-brand-500 hover:text-white transition"
+              className="p-2 rounded-full border border-white/20 text-white hover:bg-white/10 transition"
             >
               <FacebookIcon />
             </a>
@@ -54,7 +67,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="p-2 rounded-full bg-white text-brand-700 hover:bg-brand-500 hover:text-white transition"
+              className="p-2 rounded-full border border-white/20 text-white hover:bg-white/10 transition"
             >
               <InstagramIcon />
             </a>
@@ -63,7 +76,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="YouTube"
-              className="p-2 rounded-full bg-white text-brand-700 hover:bg-brand-500 hover:text-white transition"
+              className="p-2 rounded-full border border-white/20 text-white hover:bg-white/10 transition"
             >
               <YoutubeIcon />
             </a>
@@ -71,13 +84,13 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-brand-700">Services</h3>
-          <ul className="mt-3 space-y-2 text-body/80">
+          <h3 className="font-semibold text-accent">Services</h3>
+          <ul className="mt-3 space-y-2 text-white/80">
             {SERVICES.map((s) => (
               <li key={s.slug}>
                 <Link
                   href={`/services/${s.slug}`}
-                  className="hover:text-brand-700 transition"
+                  className="hover:text-white transition"
                 >
                   {s.name}
                 </Link>
@@ -87,13 +100,13 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-brand-700">Pune Areas</h3>
-          <ul className="mt-3 space-y-2 text-body/80">
+          <h3 className="font-semibold text-accent">Pune Areas</h3>
+          <ul className="mt-3 space-y-2 text-white/80">
             {footerLocalities.map((l) => (
               <li key={l.slug}>
                 <Link
                   href={`/pune/${l.slug}`}
-                  className="hover:text-brand-700 transition"
+                  className="hover:text-white transition"
                 >
                   {l.name}
                 </Link>
@@ -102,7 +115,7 @@ export function Footer() {
             <li>
               <Link
                 href="/pune"
-                className="text-brand-700 font-semibold hover:underline"
+                className="text-accent font-semibold hover:underline"
               >
                 All 60+ areas →
               </Link>
@@ -111,46 +124,46 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-semibold text-brand-700">Contact</h3>
-          <ul className="mt-3 space-y-3 text-body/80">
+          <h3 className="font-semibold text-accent">Contact</h3>
+          <ul className="mt-3 space-y-3 text-white/80">
             <li className="flex items-start gap-2">
-              <MapPin size={16} className="mt-0.5 shrink-0 text-brand-500" />
+              <MapPin size={16} className="mt-0.5 shrink-0 text-accent" />
               <span>
                 {SITE.address.street}, {SITE.address.city} {SITE.address.pincode}
               </span>
             </li>
             <li className="flex items-center gap-2">
-              <Phone size={16} className="text-brand-500" />
+              <Phone size={16} className="text-accent" />
               <a
                 href={`tel:${SITE.phone}`}
-                className="hover:text-brand-700 transition"
+                className="hover:text-white transition"
               >
                 {SITE.phoneDisplay}
               </a>
             </li>
             <li className="flex items-center gap-2">
-              <Mail size={16} className="text-brand-500" />
+              <Mail size={16} className="text-accent" />
               <a
                 href={`mailto:${SITE.email}`}
-                className="hover:text-brand-700 transition break-all"
+                className="hover:text-white transition break-all"
               >
                 {SITE.email}
               </a>
             </li>
           </ul>
-          <ul className="mt-4 space-y-1 text-xs text-body/60">
+          <ul className="mt-4 space-y-1 text-xs text-white/60">
             <li>
-              <Link href="/blog" className="hover:text-brand-700">
+              <Link href="/blog" className="hover:text-white">
                 Blog
               </Link>
             </li>
             <li>
-              <Link href="/about" className="hover:text-brand-700">
+              <Link href="/about" className="hover:text-white">
                 About
               </Link>
             </li>
             <li>
-              <Link href="/contact" className="hover:text-brand-700">
+              <Link href="/contact" className="hover:text-white">
                 Get a Free Quote
               </Link>
             </li>
@@ -158,7 +171,7 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-brand-100 py-4 text-center text-xs text-body/60">
+      <div className="border-t border-white/10 py-4 text-center text-xs text-white/60">
         © {new Date().getFullYear()} {SITE.legalName} — Govt-Licensed Pest
         Control in Pune
       </div>

@@ -72,13 +72,16 @@ export function BookingForm({
 
   const wrapperClass =
     variant === "card"
-      ? "bg-white border border-brand-100 rounded-lg shadow-primary p-5"
-      : "bg-brand-50/50 border border-brand-100 rounded-lg p-5";
+      ? "bg-white border border-brand-100 rounded-3xl shadow-elegant p-6"
+      : "bg-cream/50 border border-brand-100 rounded-3xl p-6";
+
+  const inputClass =
+    "mt-1 w-full px-4 py-2.5 border border-brand-100 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition";
 
   return (
     <form onSubmit={onSubmit} className={`flex flex-col gap-3 ${wrapperClass}`}>
       <h2 className="font-primary text-xl font-bold text-brand-700 text-center">
-        Get a <span className="text-white bg-brand-500 px-2 py-0.5 rounded">Free Quote</span>
+        Get a <span className="text-white bg-brand-500 px-2 py-0.5 rounded-full">Free Quote</span>
       </h2>
 
       <div>
@@ -89,7 +92,7 @@ export function BookingForm({
           required
           name="name"
           autoComplete="name"
-          className="mt-1 w-full px-3 py-2 border border-brand-100 rounded-md focus:outline-none focus:border-brand-500"
+          className={inputClass}
           placeholder="Your name"
         />
       </div>
@@ -105,7 +108,7 @@ export function BookingForm({
           autoComplete="tel"
           inputMode="numeric"
           pattern="[0-9+\- ]{7,}"
-          className="mt-1 w-full px-3 py-2 border border-brand-100 rounded-md focus:outline-none focus:border-brand-500"
+          className={inputClass}
           placeholder="Your phone number"
         />
       </div>
@@ -118,7 +121,7 @@ export function BookingForm({
           required
           name="service"
           defaultValue={defaultService}
-          className="mt-1 w-full px-3 py-2 border border-brand-100 rounded-md focus:outline-none focus:border-brand-500 bg-white"
+          className={`${inputClass} bg-white`}
         >
           <option value="">Select a service...</option>
           {SERVICES.map((s) => (
@@ -138,7 +141,7 @@ export function BookingForm({
           name="address"
           defaultValue={defaultLocality}
           autoComplete="street-address"
-          className="mt-1 w-full px-3 py-2 border border-brand-100 rounded-md focus:outline-none focus:border-brand-500"
+          className={inputClass}
           placeholder={`e.g. ${defaultLocality || "Baner, Pune 411045"}`}
         />
       </div>
@@ -177,7 +180,7 @@ export function BookingForm({
       <button
         type="submit"
         disabled={sending}
-        className="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-md bg-brand-500 px-4 py-3 font-semibold text-white shadow-primary hover:bg-brand-700 disabled:opacity-60 transition"
+        className="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-4 py-3 font-semibold text-white shadow-primary hover:bg-brand-700 disabled:opacity-60 transition"
       >
         {sending ? (
           <>

@@ -10,7 +10,7 @@ export function OrganizationSchema() {
         name: SITE.legalName,
         alternateName: SITE.name,
         url: SITE.url,
-        logo: `${SITE.url}/logo.webp`,
+        logo: `${SITE.url}/images/Navbar/logo-mark.png`,
         foundingDate: `${SITE.founded}-01-01`,
         telephone: SITE.phone,
         email: SITE.email,

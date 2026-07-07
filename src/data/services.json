@@ -4,14 +4,10 @@
     "name": "Termite Control",
     "shortName": "Termite",
     "pestType": "Termite",
-    "priceFrom": 1499,
-    "priceUnit": "per BHK",
     "treatmentMethod": "Drill, Fill & Seal + Chemical Barrier",
-    "chemicalsUsed": ["Imidacloprid 30.5% SC", "Fipronil 2.92% EC"],
     "durationMinutes": 90,
-    "warrantyMonths": 60,
     "icon": "/images/Option/termite.webp",
-    "tagline": "Govt-licensed termite treatment with 5-year warranty",
+    "tagline": "Govt-licensed termite treatment with a real re-service guarantee",
     "metaKeywords": [
       "termite control pune",
       "anti termite treatment pune",
@@ -28,7 +24,11 @@
     "process": [
       "Free site inspection and identification of infestation zones",
       "Drilling at skirting / wall-floor junctions and chemical barrier injection",
-      "Post-treatment sealing and 5-year warranty card issued"
+      "Post-treatment sealing and completion certificate issued"
+    ],
+    "segments": [
+      "residential",
+      "commercial"
     ]
   },
   {
@@ -36,12 +36,8 @@
     "name": "Cockroach Control",
     "shortName": "Cockroach",
     "pestType": "Cockroach",
-    "priceFrom": 799,
-    "priceUnit": "per BHK",
     "treatmentMethod": "Gel-Baiting + Targeted Spray",
-    "chemicalsUsed": ["Imidacloprid Gel 2.15%", "Fipronil Spray 2.92% EC"],
     "durationMinutes": 60,
-    "warrantyMonths": 3,
     "icon": "/images/Option/cockroach.webp",
     "tagline": "Odourless gel baiting — safe for kitchens and kids",
     "metaKeywords": [
@@ -59,6 +55,10 @@
       "Free inspection of kitchen, bathrooms and drain entry points",
       "Strategic gel-bait dotting and targeted spray application",
       "1 free follow-up visit within 90 days if activity persists"
+    ],
+    "segments": [
+      "residential",
+      "commercial"
     ]
   },
   {
@@ -66,12 +66,8 @@
     "name": "Bed Bug Treatment",
     "shortName": "Bed Bug",
     "pestType": "Bed Bug",
-    "priceFrom": 1299,
-    "priceUnit": "per bedroom",
     "treatmentMethod": "Two-Cycle Insecticide Treatment",
-    "chemicalsUsed": ["Lambda-cyhalothrin 5% EC", "Deltamethrin 2.5% SC"],
     "durationMinutes": 90,
-    "warrantyMonths": 3,
     "icon": "/images/Option/bedbug.webp",
     "tagline": "Two-cycle treatment that kills adults and eggs",
     "metaKeywords": [
@@ -89,6 +85,10 @@
       "Free inspection of mattresses, frames, sofas and skirting",
       "Two-cycle insecticide treatment 14 days apart to break the egg-hatch cycle",
       "Free callback within 90 days if any activity returns"
+    ],
+    "segments": [
+      "residential",
+      "commercial"
     ]
   },
   {
@@ -96,12 +96,8 @@
     "name": "Mosquito Control",
     "shortName": "Mosquito",
     "pestType": "Mosquito",
-    "priceFrom": 999,
-    "priceUnit": "per visit",
     "treatmentMethod": "Indoor Residual Spray + Larvicide Treatment",
-    "chemicalsUsed": ["Cyfluthrin 10% WP", "Temephos 50% EC"],
     "durationMinutes": 60,
-    "warrantyMonths": 1,
     "icon": "/images/Option/mosquito.webp",
     "tagline": "Dengue, malaria and chikungunya vector control",
     "metaKeywords": [
@@ -119,6 +115,10 @@
       "Source-reduction audit of all water-holding sites on the premises",
       "Indoor residual spray + outdoor fogging where required",
       "Larvicide application in stagnant water bodies"
+    ],
+    "segments": [
+      "residential",
+      "commercial"
     ]
   },
   {
@@ -126,12 +126,8 @@
     "name": "Rodent Control",
     "shortName": "Rodent",
     "pestType": "Rat & Mouse",
-    "priceFrom": 1199,
-    "priceUnit": "per visit",
     "treatmentMethod": "Burrow Baiting + Glue Boards + Entry Sealing",
-    "chemicalsUsed": ["Bromadiolone 0.005% wax block"],
     "durationMinutes": 60,
-    "warrantyMonths": 3,
     "icon": "/images/Option/mouse.webp",
     "tagline": "Discreet baiting and entry-point sealing",
     "metaKeywords": [
@@ -149,7 +145,11 @@
     "process": [
       "Inspection to map rodent runways and entry points",
       "Bait stations + glue boards placed in unobtrusive locations",
-      "Entry-point sealing recommendations + 90-day callback"
+      "Entry-point sealing recommendations and a free re-service if activity returns"
+    ],
+    "segments": [
+      "residential",
+      "commercial"
     ]
   },
   {
@@ -157,12 +157,8 @@
     "name": "Ant Control",
     "shortName": "Ant",
     "pestType": "Ant",
-    "priceFrom": 799,
-    "priceUnit": "per BHK",
     "treatmentMethod": "Colony-Targeting Gel Bait + Perimeter Spray",
-    "chemicalsUsed": ["Imidacloprid Gel 2.15%", "Bifenthrin 2.5% EC"],
     "durationMinutes": 45,
-    "warrantyMonths": 3,
     "icon": "/images/Option/ant.webp",
     "tagline": "Kills the colony, not just the trail",
     "metaKeywords": [
@@ -180,6 +176,10 @@
       "Inspection of nesting sites and food sources",
       "Gel-bait placement along trails to take poison back to the colony",
       "Perimeter spray on entry points and skirting"
+    ],
+    "segments": [
+      "residential",
+      "commercial"
     ]
   },
   {
@@ -187,12 +187,8 @@
     "name": "Flea & Fly Control",
     "shortName": "Flea & Fly",
     "pestType": "Flea & Fly",
-    "priceFrom": 999,
-    "priceUnit": "per visit",
     "treatmentMethod": "IGR-based Spray + Fly Trap Installation",
-    "chemicalsUsed": ["Methoprene IGR", "Imidacloprid 17.8% SL"],
     "durationMinutes": 60,
-    "warrantyMonths": 1,
     "icon": "/images/Option/flea.webp",
     "tagline": "Breaks the breeding cycle, not just adults",
     "metaKeywords": [
@@ -210,6 +206,10 @@
       "Identification of breeding source (garbage, drains, pet bedding)",
       "IGR-based residual spray on harborage zones",
       "Fly traps or UV light recommendations for commercial spaces"
+    ],
+    "segments": [
+      "residential",
+      "commercial"
     ]
   },
   {
@@ -217,12 +217,8 @@
     "name": "Wood Borer Control",
     "shortName": "Wood Borer",
     "pestType": "Wood Borer",
-    "priceFrom": 1599,
-    "priceUnit": "per furniture item",
     "treatmentMethod": "Borehole Injection + Surface Spray",
-    "chemicalsUsed": ["Chlorpyrifos 20% EC", "Cypermethrin 25% EC"],
     "durationMinutes": 75,
-    "warrantyMonths": 12,
     "icon": "/images/Option/wood.webp",
     "tagline": "Saves antique furniture and structural woodwork",
     "metaKeywords": [
@@ -239,7 +235,10 @@
     "process": [
       "Identification of active boreholes vs old damage",
       "Insecticide injection into each active borehole",
-      "Surface spray + 12-month warranty"
+      "Surface spray treatment and follow-up inspection"
+    ],
+    "segments": [
+      "residential"
     ]
   },
   {
@@ -247,12 +246,8 @@
     "name": "Sanitization & Disinfection",
     "shortName": "Sanitization",
     "pestType": "Disinfection",
-    "priceFrom": 1499,
-    "priceUnit": "per 1,000 sq.ft",
     "treatmentMethod": "Hospital-Grade Disinfectant Fogging + Surface Spray",
-    "chemicalsUsed": ["Quaternary Ammonium Compound", "Sodium Hypochlorite 1%"],
     "durationMinutes": 60,
-    "warrantyMonths": 0,
     "icon": "/images/Option/general.webp",
     "tagline": "Hospital-grade disinfection for homes, offices and clinics",
     "metaKeywords": [
@@ -270,6 +265,10 @@
       "Pre-treatment area prep and removal of loose items",
       "ULV fogging of all rooms with hospital-grade disinfectant",
       "High-touch surface spray and air-out window"
+    ],
+    "segments": [
+      "residential",
+      "commercial"
     ]
   }
 ]

@@ -28,7 +28,7 @@ export function LocalityGrid({
             <li key={l.slug}>
               <Link
                 href={href}
-                className="group block rounded-md border border-brand-100 bg-white px-3 py-2 transition hover:border-brand-500 hover:bg-brand-50"
+                className="bento-card group block px-3 py-2 hover:border-brand-500"
               >
                 <div className="flex items-center gap-1 font-semibold text-brand-700">
                   <MapPin size={14} className="shrink-0" /> {l.name}

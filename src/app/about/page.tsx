@@ -1,15 +1,40 @@
 import type { Metadata } from "next";
-import { Award, Shield, Sparkles } from "lucide-react";
+import { Award, Handshake, HeartHandshake, Leaf, ShieldCheck, Users } from "lucide-react";
 import { Breadcrumb } from "@/components/Breadcrumb";
-import { TrustBar } from "@/components/TrustBar";
+import { PageHero } from "@/components/PageHero";
+import { CTASection } from "@/components/CTASection";
+import { StatCounter } from "@/components/StatCounter";
 import { LocalBusinessSchema } from "@/components/schema/LocalBusiness";
-import { SITE, telLink } from "@/data/site";
+import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
   title: `About ${SITE.legalName} | Pune's Trusted Pest Control Since ${SITE.founded}`,
-  description: `Founded in ${SITE.founded}, ${SITE.legalName} is a govt-licensed pest control company serving all of Pune with CIB&RC-registered treatments and up to 5-year warranties.`,
+  description: `Founded in ${SITE.founded}, ${SITE.legalName} is a govt-licensed pest control company serving all of Pune with CIB&RC-registered treatments and a real re-service guarantee.`,
   alternates: { canonical: "/about" },
 };
+
+const values = [
+  {
+    icon: ShieldCheck,
+    title: "Licensed & audited",
+    body: "We work only with CIB&RC-approved chemicals and government-issued licenses. Documentation on request.",
+  },
+  {
+    icon: Leaf,
+    title: "Safer by default",
+    body: "Low-odour, low-exposure formulations designed to be safe for children, pets and food-prep areas.",
+  },
+  {
+    icon: Handshake,
+    title: "Honest scope",
+    body: "A written plan before we start. No pressure, no upsells, no surprises on the invoice.",
+  },
+  {
+    icon: HeartHandshake,
+    title: "Follow-ups we honour",
+    body: "If pests return within your service window, we come back — free — until they don't.",
+  },
+];
 
 export default function AboutPage() {
   return (
@@ -23,99 +48,109 @@ export default function AboutPage() {
         ]}
       />
 
-      <section className="container mx-auto pt-8 pb-12">
-        <h1 className="font-primary text-3xl sm:text-4xl font-bold text-brand-700">
-          About {SITE.legalName}
-        </h1>
-        <p className="mt-4 text-lg text-body/80 max-w-3xl">
-          {SITE.legalName} is a govt-licensed pest control company headquartered
-          at {SITE.address.street}, {SITE.address.city} {SITE.address.pincode}.
-          Founded in {SITE.founded}, we&apos;ve completed{" "}
-          {SITE.stats.treatmentsCompleted.toLocaleString("en-IN")}+ treatments
-          across {SITE.serviceArea.join(", ")} and the surrounding belt — for
-          homes, housing societies, restaurants, hotels, hospitals,
-          manufacturing units, and warehouses.
+      <PageHero
+        eyebrow="About us"
+        title="Built on a simple standard: do it once, do it right."
+        subtitle={`Entomon started in ${SITE.founded} because Pune deserved better than fear-selling and hidden costs. Today we serve ${SITE.stats.treatmentsCompleted.toLocaleString("en-IN")}+ homes, restaurants, offices and builders across the city.`}
+      />
+
+      <section className="container mx-auto max-w-4xl py-16">
+        <div className="max-w-none">
+          <p className="text-lg leading-relaxed text-body">
+            Pest control in India is a crowded market — and honestly, most of
+            it is average. Un-licensed technicians, banned chemicals, service
+            promises that vanish the moment you call back.
+          </p>
+          <p className="mt-4 text-body/70">
+            We built {SITE.name} to be the opposite. Every treatment comes
+            with a written scope, licensed chemicals, and a follow-up
+            commitment you can actually count on. Every technician is
+            trained, background-verified and equipped with modern gear. And
+            every job — from a studio apartment to a large society — gets the
+            same attention.
+          </p>
+          <p className="mt-4 text-body/70">
+            We&apos;re small enough to care, and big enough to show up the
+            same day.
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-cream py-16">
+        <div className="container mx-auto grid grid-cols-2 gap-8 sm:grid-cols-4">
+          <StatCounter
+            value={SITE.yearsInBusiness}
+            suffix="+"
+            label="Years serving Pune"
+          />
+          <StatCounter
+            value={SITE.stats.treatmentsCompleted}
+            suffix="+"
+            label="Treatments delivered"
+          />
+          <StatCounter value={28} suffix="+" label="Neighborhoods covered" />
+          <StatCounter value={5} suffix="/5" label="Google rating" />
+        </div>
+      </section>
+
+      <section className="container mx-auto py-20">
+        <p className="font-primary text-xs uppercase tracking-[0.2em] text-accent">
+          What we stand for
         </p>
-      </section>
-
-      <TrustBar />
-
-      <section className="container mx-auto py-12 grid md:grid-cols-3 gap-6">
-        <article className="bg-white border border-brand-100 rounded-lg p-5">
-          <Award className="text-brand-500" size={28} />
-          <h2 className="mt-3 font-primary text-lg font-bold text-brand-700">
-            Govt-licensed &amp; insured
-          </h2>
-          <p className="mt-2 text-sm text-body/80">
-            All actives we use are registered with the Central Insecticides
-            Board &amp; Registration Committee (CIB&amp;RC). Our technicians
-            carry valid licences and the business carries third-party
-            liability insurance.
-          </p>
-        </article>
-        <article className="bg-white border border-brand-100 rounded-lg p-5">
-          <Shield className="text-brand-500" size={28} />
-          <h2 className="mt-3 font-primary text-lg font-bold text-brand-700">
-            5-year termite warranty
-          </h2>
-          <p className="mt-2 text-sm text-body/80">
-            Termite treatments carry a 5-year warranty. Cockroach, bed-bug,
-            rodent and ant treatments include a 90-day free-callback
-            guarantee. Warranty cards are issued on the day of treatment.
-          </p>
-        </article>
-        <article className="bg-white border border-brand-100 rounded-lg p-5">
-          <Sparkles className="text-brand-500" size={28} />
-          <h2 className="mt-3 font-primary text-lg font-bold text-brand-700">
-            Eco-safer chemistry
-          </h2>
-          <p className="mt-2 text-sm text-body/80">
-            We default to gel-bait and water-based residual sprays — odourless,
-            no need to vacate, and safe around children and pets after the
-            recommended drying time.
-          </p>
-        </article>
-      </section>
-
-      <section className="container mx-auto pb-16">
-        <h2 className="font-primary text-2xl font-bold text-brand-700">
-          Industries we serve in Pune
+        <h2 className="mt-3 max-w-2xl font-primary text-3xl font-bold text-balance sm:text-4xl text-brand-700">
+          Values you can measure, not just read.
         </h2>
-        <ul className="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm">
-          {[
-            "Residential apartments & societies",
-            "Bungalows & gated villas",
-            "Restaurants & cafés",
-            "Hotels & serviced apartments",
-            "Hospitals & clinics",
-            "Schools & colleges",
-            "Office spaces & IT parks",
-            "Manufacturing & MIDC units",
-            "Warehouses & cold storage",
-            "Retail stores & malls",
-          ].map((seg) => (
-            <li
-              key={seg}
-              className="rounded-md border border-brand-100 bg-white px-3 py-2 text-body/80"
-            >
-              {seg}
-            </li>
+        <div className="mt-10 grid gap-4 md:grid-cols-2">
+          {values.map((v) => (
+            <div key={v.title} className="bento-card p-8">
+              <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-500 text-white">
+                <v.icon size={20} />
+              </span>
+              <h3 className="mt-5 font-primary text-lg font-semibold text-body">
+                {v.title}
+              </h3>
+              <p className="mt-2 text-sm text-body/70">{v.body}</p>
+            </div>
           ))}
-        </ul>
+        </div>
       </section>
 
-      <section className="container mx-auto pb-16">
-        <h2 className="font-primary text-2xl font-bold text-brand-700">
-          Talk to us
-        </h2>
-        <p className="mt-2 text-body/80">
-          Call{" "}
-          <a href={telLink} className="text-brand-700 font-semibold underline">
-            {SITE.phoneDisplay}
-          </a>{" "}
-          for a free same-day inspection across Pune and Pimpri-Chinchwad.
-        </p>
+      <section className="container mx-auto pb-8">
+        <div className="grid gap-4 sm:grid-cols-3">
+          <div className="bento-card p-6">
+            <Award size={24} className="text-accent" />
+            <h3 className="mt-3 font-primary text-lg font-semibold text-body">
+              Government licensed
+            </h3>
+            <p className="mt-2 text-sm text-body/70">
+              Registered pest control operator with valid state license —
+              displayed on every invoice.
+            </p>
+          </div>
+          <div className="bento-card p-6">
+            <ShieldCheck size={24} className="text-accent" />
+            <h3 className="mt-3 font-primary text-lg font-semibold text-body">
+              CIB&amp;RC-approved
+            </h3>
+            <p className="mt-2 text-sm text-body/70">
+              Only formulations approved by the Central Insecticides Board
+              &amp; Registration Committee.
+            </p>
+          </div>
+          <div className="bento-card p-6">
+            <Users size={24} className="text-accent" />
+            <h3 className="mt-3 font-primary text-lg font-semibold text-body">
+              Trained team
+            </h3>
+            <p className="mt-2 text-sm text-body/70">
+              Background-verified, uniformed technicians with continuous
+              product and safety training.
+            </p>
+          </div>
+        </div>
       </section>
+
+      <CTASection />
     </>
   );
 }

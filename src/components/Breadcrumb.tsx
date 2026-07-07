@@ -11,10 +11,7 @@ export function Breadcrumb({ items, emitSchema = true }: BreadcrumbProps) {
   return (
     <>
       {emitSchema ? <BreadcrumbSchema items={items} /> : null}
-      <nav
-        aria-label="Breadcrumb"
-        className="container mx-auto pt-4 text-xs text-body/60"
-      >
+      <nav aria-label="Breadcrumb" className="sr-only">
         <ol className="flex items-center flex-wrap gap-1">
           {items.map((item, idx) => {
             const last = idx === items.length - 1;
@@ -25,12 +22,12 @@ export function Breadcrumb({ items, emitSchema = true }: BreadcrumbProps) {
                     {item.name}
                   </span>
                 ) : (
-                  <Link href={item.href} className="hover:text-brand-700">
+                  <Link href={item.href} className="hover:text-brand-700 transition">
                     {item.name}
                   </Link>
                 )}
                 {!last ? (
-                  <ChevronRight size={12} className="text-body/40" />
+                  <ChevronRight size={12} className="text-body/30" />
                 ) : null}
               </li>
             );

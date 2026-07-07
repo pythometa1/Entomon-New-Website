@@ -9,17 +9,14 @@ export interface Service {
   name: string;
   shortName: string;
   pestType: string;
-  priceFrom: number;
-  priceUnit: string;
   treatmentMethod: string;
-  chemicalsUsed: string[];
   durationMinutes: number;
-  warrantyMonths: number;
   icon: string;
   tagline: string;
   metaKeywords: string[];
   commonSigns: string[];
   process: string[];
+  segments: ("residential" | "commercial")[];
 }
 
 export interface Locality {
@@ -92,9 +89,15 @@ export function getAllLocalitySlugs(): string[] {
   return localities.map((l) => l.slug);
 }
 
+export function getServicesBySegment(
+  segment: "residential" | "commercial"
+): Service[] {
+  return services.filter((s) => s.segments.includes(segment));
+}
+
 /**
  * Resolve a FAQ entry, substituting locality/service tokens like {locality},
- * {nearbyAreas}, {localityBlurb}, {service}, {price}.
+ * {nearbyAreas}, {localityBlurb}, {service}.
  */
 export function resolveFaq(
   id: string,
@@ -122,9 +125,7 @@ export function resolveFaq(
         .replaceAll("{localityBlurb}", ctx.locality.blurb);
     }
     if (ctx.service) {
-      out = out
-        .replaceAll("{service}", ctx.service.name)
-        .replaceAll("{price}", `₹${ctx.service.priceFrom.toLocaleString("en-IN")}`);
+      out = out.replaceAll("{service}", ctx.service.name);
     }
     return out;
   };

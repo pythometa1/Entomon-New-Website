@@ -6,13 +6,13 @@ export function StickyMobileCTA() {
   return (
     <nav
       aria-label="Quick contact"
-      className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-brand-100 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]"
+      className="md:hidden fixed bottom-3 left-3 right-3 z-40 rounded-2xl border border-brand-100 bg-white/95 backdrop-blur shadow-elegant"
     >
       <ul className="grid grid-cols-3 text-xs font-semibold">
         <li>
           <a
             href={telLink}
-            className="flex flex-col items-center justify-center gap-1 py-2.5 text-brand-700 hover:bg-brand-50"
+            className="flex flex-col items-center justify-center gap-1 py-3 rounded-l-2xl text-brand-700 hover:bg-cream"
           >
             <Phone size={20} /> Call
           </a>
@@ -22,7 +22,7 @@ export function StickyMobileCTA() {
             href={whatsappLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex flex-col items-center justify-center gap-1 py-2.5 text-green-700 hover:bg-green-50"
+            className="flex flex-col items-center justify-center gap-1 py-3 text-emerald-700 hover:bg-emerald-50"
           >
             <MessageCircle size={20} /> WhatsApp
           </a>
@@ -30,7 +30,7 @@ export function StickyMobileCTA() {
         <li>
           <Link
             href="/contact"
-            className="flex flex-col items-center justify-center gap-1 py-2.5 text-white bg-brand-500"
+            className="flex flex-col items-center justify-center gap-1 py-3 rounded-r-2xl text-white bg-brand-500"
           >
             <Calendar size={20} /> Free Inspection
           </Link>

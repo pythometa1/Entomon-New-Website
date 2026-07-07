@@ -28,13 +28,13 @@ export default function ThankYouPage() {
       <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 rounded-md bg-brand-500 px-5 py-3 font-semibold text-white shadow-primary hover:bg-brand-700 transition"
+          className="inline-flex items-center gap-2 rounded-full bg-brand-500 px-5 py-3 font-semibold text-white shadow-primary hover:bg-brand-700 transition"
         >
           Back to home
         </Link>
         <Link
           href="/pune"
-          className="inline-flex items-center gap-2 rounded-md border-2 border-brand-500 bg-white px-5 py-3 font-semibold text-brand-700 hover:bg-brand-50 transition"
+          className="inline-flex items-center gap-2 rounded-full border-2 border-brand-500 bg-white px-5 py-3 font-semibold text-brand-700 hover:bg-cream transition"
         >
           Browse Pune areas
         </Link>

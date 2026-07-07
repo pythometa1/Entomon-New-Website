@@ -27,46 +27,34 @@
   "general-eco-friendly": {
     "scope": "general",
     "question": "Do you offer eco-friendly or herbal pest control?",
-    "answer": "Yes — for clients who prefer it we offer botanical-extract-based treatments using neem-derived and pyrethrin (chrysanthemum-derived) actives. Effectiveness is comparable to synthetic options for cockroach, ant and mosquito treatment, but at a small price premium."
+    "answer": "Yes — for clients who prefer it we offer botanical-extract-based treatments using neem-derived and pyrethrin (chrysanthemum-derived) actives. Effectiveness is comparable to synthetic options for cockroach, ant and mosquito treatment."
   },
   "general-warranty": {
     "scope": "general",
     "question": "Do you offer a warranty on pest control?",
-    "answer": "Yes. Termite treatment carries a 5-year warranty. Bed bug, cockroach, rodent and ant treatments include a 90-day free-callback guarantee. Wood borer treatment carries a 12-month warranty. The warranty card is issued on the day of treatment."
+    "answer": "Yes. If pests return to a treated area within your service window, we come back and re-treat it at no extra charge — no hidden costs, no upsell. This guarantee applies across every service we offer."
   },
   "general-after-treatment-sightings": {
     "scope": "general",
     "question": "I saw pests after treatment — is that normal?",
     "answer": "Yes, especially for cockroaches and bed bugs. Treatment drives pests out of harborage, so you may see a temporary increase in visible activity over 7–14 days. Population should drop sharply after that. If activity persists beyond 14 days, call us for a free callback."
   },
-  "general-cost-range-pune": {
-    "scope": "general",
-    "question": "How much does pest control cost in Pune?",
-    "answer": "Pricing depends on the service and property size. Cockroach and ant control starts at ₹799 per BHK. Bed bug treatment starts at ₹1,299 per bedroom. Termite control starts at ₹1,499 per BHK with a 5-year warranty. Use our pricing table for exact rates by BHK size."
-  },
   "general-diy-vs-pro": {
     "scope": "general",
     "question": "Can I do pest control myself instead of hiring a professional?",
     "answer": "DIY supermarket sprays kill visible pests but don't reach the colony or harborage, so the problem returns. Professional treatment uses CIB&RC-registered actives, technician-grade equipment, and follow-up protocols. For termite, bed bug and wood-borer, DIY is rarely effective."
   },
-
-  "termite-cost": {
-    "scope": "service",
-    "service": "termite-control",
-    "question": "How much does termite control cost in Pune?",
-    "answer": "Termite control in Pune starts at ₹1,499 per BHK with a 5-year warranty. A 1BHK is typically ₹1,499–₹2,499, a 2BHK ₹2,999–₹3,999, and a 3BHK ₹4,499–₹5,499 depending on infestation severity. Pre-construction termite treatment is priced per sq.ft."
-  },
   "termite-process": {
     "scope": "service",
     "service": "termite-control",
     "question": "How is termite treatment done?",
-    "answer": "We drill 12mm holes at the wall-floor junction at 12-inch intervals, inject Imidacloprid-based termiticide to form a chemical barrier, then seal the holes with white cement. Visible woodwork is also spray-treated. The treatment is typically completed in a single visit of 60–120 minutes for a 2BHK."
+    "answer": "We drill 12mm holes at the wall-floor junction at 12-inch intervals, inject a CIB&RC-approved termiticide to form a chemical barrier, then seal the holes with white cement. Visible woodwork is also spray-treated. The treatment is typically completed in a single visit of 60–120 minutes for a 2BHK."
   },
   "termite-warranty": {
     "scope": "service",
     "service": "termite-control",
-    "question": "What's covered under the 5-year termite warranty?",
-    "answer": "If termite activity returns to any treated area within 5 years, we re-treat free of cost. The warranty card is issued on the day of treatment and is valid even if you sell the property. It excludes new construction or extensions added after the original treatment."
+    "question": "What's covered under Entomon's termite guarantee?",
+    "answer": "If termite activity returns to any treated area within your service window, we re-treat it free of cost. The guarantee is honoured even if you sell the property. It excludes new construction or extensions added after the original treatment."
   },
   "termite-pre-construction": {
     "scope": "service",
@@ -80,18 +68,11 @@
     "question": "What are the signs of termite infestation?",
     "answer": "Look for mud tubes on walls, hollow-sounding woodwork when tapped, discarded wings near windows after a flying-termite swarm, fine wood dust (frass) below furniture, and bubbling or peeling paint. If you see any of these, book a free inspection immediately."
   },
-
-  "cockroach-cost": {
-    "scope": "service",
-    "service": "cockroach-control",
-    "question": "How much does cockroach control cost in Pune?",
-    "answer": "Cockroach control in Pune starts at ₹799 per BHK. A 1BHK is ₹799–₹1,099, a 2BHK ₹1,299–₹1,599, a 3BHK ₹1,799–₹2,099. Annual maintenance contracts (AMC) with 4 visits start at ₹2,999 for a 1BHK."
-  },
   "cockroach-process": {
     "scope": "service",
     "service": "cockroach-control",
     "question": "How does gel-baiting cockroach treatment work?",
-    "answer": "Our technician applies tiny dots of Imidacloprid gel bait in hidden harborage zones — under sinks, behind appliances, inside cabinet hinges. Cockroaches eat the bait, return to their nest, and the slow-acting active kills the whole colony through trophallaxis. No spray, no smell, no need to vacate."
+    "answer": "Our technician applies tiny dots of gel bait in hidden harborage zones — under sinks, behind appliances, inside cabinet hinges. Cockroaches eat the bait, return to their nest, and the slow-acting active kills the whole colony through trophallaxis. No spray, no smell, no need to vacate."
   },
   "cockroach-safety": {
     "scope": "service",
@@ -103,14 +84,7 @@
     "scope": "service",
     "service": "cockroach-control",
     "question": "What if cockroaches come back after treatment?",
-    "answer": "We include a 90-day free-callback. If cockroach activity persists beyond 14 days post-treatment, we return at no charge for re-application. AMC clients get unlimited callbacks during the contract period."
-  },
-
-  "bed-bug-cost": {
-    "scope": "service",
-    "service": "bed-bug-control",
-    "question": "How much does bed bug treatment cost in Pune?",
-    "answer": "Bed bug treatment in Pune starts at ₹1,299 per bedroom. A 1BHK is typically ₹1,299–₹1,799, a 2BHK ₹2,499–₹2,999, a 3BHK ₹3,499–₹3,999. The price covers two treatment cycles 14 days apart."
+    "answer": "We include a free-callback guarantee. If cockroach activity persists beyond 14 days post-treatment, we return at no charge for re-application. AMC clients get unlimited callbacks during the contract period."
   },
   "bed-bug-process": {
     "scope": "service",
@@ -128,20 +102,13 @@
     "scope": "service",
     "service": "bed-bug-control",
     "question": "Is bed bug treatment guaranteed to work?",
-    "answer": "Yes — we offer a 90-day free-callback guarantee on bed bug treatment. If any activity returns within 90 days, we re-treat at no charge. The two-cycle protocol with our chemical combination has a 95%+ first-time success rate."
-  },
-
-  "mosquito-cost": {
-    "scope": "service",
-    "service": "mosquito-control",
-    "question": "How much does mosquito control cost in Pune?",
-    "answer": "Indoor residual mosquito treatment for a 2BHK starts at ₹999. Outdoor fogging for a society or open compound starts at ₹2,499 per 5,000 sq.ft. Monthly mosquito-control contracts for commercial premises start at ₹3,499."
+    "answer": "Yes — we back bed bug treatment with a free-callback guarantee. If any activity returns within your service window, we re-treat at no charge. The two-cycle protocol with our chemical combination has a 95%+ first-time success rate."
   },
   "mosquito-process": {
     "scope": "service",
     "service": "mosquito-control",
     "question": "How does mosquito control treatment work?",
-    "answer": "We do a source-reduction audit (every water-holding container is a breeding site), apply Temephos larvicide in any stagnant water that can't be drained, and finish with an indoor residual spray on walls where mosquitoes rest. For outdoor areas we use thermal fogging."
+    "answer": "We do a source-reduction audit (every water-holding container is a breeding site), apply a CIB&RC-approved larvicide in any stagnant water that can't be drained, and finish with an indoor residual spray on walls where mosquitoes rest. For outdoor areas we use thermal fogging."
   },
   "mosquito-prevention": {
     "scope": "service",
@@ -149,31 +116,17 @@
     "question": "How can I keep mosquitoes from coming back?",
     "answer": "Empty water from flower-pot saucers, AC trays and unused buckets weekly. Cover overhead tanks. Use mesh screens on windows. Wear long sleeves at dusk. For balconies and gardens, we offer monthly preventive treatment that disrupts mosquito breeding cycles."
   },
-
-  "rodent-cost": {
-    "scope": "service",
-    "service": "rodent-control",
-    "question": "How much does rodent control cost in Pune?",
-    "answer": "Rodent control for a 2BHK home starts at ₹1,199 per visit. Commercial premises (shops, restaurants, warehouses) start at ₹2,499 per visit. Monthly rodent-control contracts for commercial premises start at ₹3,499."
-  },
   "rodent-process": {
     "scope": "service",
     "service": "rodent-control",
     "question": "How is rat and mouse control done?",
-    "answer": "We map rodent runways and entry points, place tamper-resistant bait stations with Bromadiolone wax blocks in discreet locations, and use glue boards in food-prep areas where bait isn't appropriate. We also share an entry-point sealing recommendation. Follow-up visits remove carcasses."
+    "answer": "We map rodent runways and entry points, place tamper-resistant bait stations with rodenticide wax blocks in discreet locations, and use glue boards in food-prep areas where bait isn't appropriate. We also share an entry-point sealing recommendation. Follow-up visits remove carcasses."
   },
   "rodent-safety": {
     "scope": "service",
     "service": "rodent-control",
     "question": "Is rodent bait safe around children and pets?",
     "answer": "Bait blocks are placed inside lockable tamper-resistant stations that children and pets can't access. Glue boards are placed in inaccessible voids. If you have a pet that can reach the placement area, tell our technician so we can adjust placement."
-  },
-
-  "ant-cost": {
-    "scope": "service",
-    "service": "ant-control",
-    "question": "How much does ant control cost in Pune?",
-    "answer": "Ant control in Pune starts at ₹799 per BHK. A 1BHK is ₹799–₹999, a 2BHK ₹1,199–₹1,399, a 3BHK ₹1,599–₹1,799. Carpenter ant treatment for wooden furniture is priced separately at ₹1,599 per furniture item."
   },
   "ant-process": {
     "scope": "service",
@@ -187,38 +140,17 @@
     "question": "I have carpenter ants in my furniture — is that different?",
     "answer": "Yes — carpenter ants tunnel into wood and need furniture-injection treatment similar to wood-borer control. We drill small holes at active galleries and inject insecticide. Spraying alone won't reach the nesting chambers."
   },
-
-  "flea-fly-cost": {
-    "scope": "service",
-    "service": "flea-fly-control",
-    "question": "How much does flea and fly control cost in Pune?",
-    "answer": "Flea and fly treatment in Pune starts at ₹999 per visit for a 2BHK. Treatment of pet-bedding areas is included. For commercial food-service premises with fly issues, monthly contracts start at ₹2,999."
-  },
   "flea-process": {
     "scope": "service",
     "service": "flea-fly-control",
     "question": "How do you treat fleas brought in by pets?",
     "answer": "We treat pet bedding areas, carpets and soft furnishings with an IGR (insect growth regulator) spray that breaks the flea reproduction cycle plus an adulticide. We recommend you also treat the pet directly with a vet-prescribed flea product the same day for best results."
   },
-
-  "wood-borer-cost": {
-    "scope": "service",
-    "service": "wood-borer-control",
-    "question": "How much does wood borer treatment cost in Pune?",
-    "answer": "Wood borer treatment is priced per item starting at ₹1,599 per furniture piece. A full bedroom set (bed, wardrobe, dresser) is typically ₹3,999–₹4,999. Carries a 12-month warranty."
-  },
   "wood-borer-process": {
     "scope": "service",
     "service": "wood-borer-control",
     "question": "How is wood borer treatment done?",
-    "answer": "We identify active boreholes (fresh wood dust is the giveaway), inject Chlorpyrifos-based insecticide into each active hole, then surface-spray the entire piece. Treatment is single-visit and the warranty starts the same day."
-  },
-
-  "sanitization-cost": {
-    "scope": "service",
-    "service": "sanitization",
-    "question": "How much does home sanitization cost in Pune?",
-    "answer": "Sanitization in Pune starts at ₹1,499 per 1,000 sq.ft. A 2BHK is typically ₹1,499, a 3BHK ₹1,999, and offices/clinics are priced per sq.ft. We use hospital-grade quaternary ammonium disinfectants."
+    "answer": "We identify active boreholes (fresh wood dust is the giveaway), inject a professional-grade insecticide into each active hole, then surface-spray the entire piece. Treatment is single-visit and our re-service guarantee starts the same day."
   },
   "sanitization-when": {
     "scope": "service",
@@ -226,16 +158,10 @@
     "question": "When should I get my home or office sanitized?",
     "answer": "Common triggers are: returning home after illness in the family, post-construction or post-renovation, post-pest-treatment, taking possession of a new flat, and offices reopening after extended closure. Many corporates book quarterly sanitization as standing practice."
   },
-
   "locality-areas-covered": {
     "scope": "locality",
     "question": "Do you provide pest control in {locality}?",
     "answer": "Yes — Entomon serves all of {locality} and surrounding Pune areas including {nearbyAreas}. Most {locality} bookings get a free same-day inspection. Call +91 80102 81236 to schedule."
-  },
-  "locality-cost": {
-    "scope": "locality",
-    "question": "How much does pest control cost in {locality}, Pune?",
-    "answer": "Pricing in {locality} is the same as our standard Pune rates — cockroach and ant control start at ₹799 per BHK, bed bug at ₹1,299 per bedroom, termite at ₹1,499 per BHK with 5-year warranty. No locality-specific premium."
   },
   "locality-response-time": {
     "scope": "locality",
@@ -249,8 +175,8 @@
   },
   "locality-warranty": {
     "scope": "locality",
-    "question": "Is the warranty the same for {locality} clients?",
-    "answer": "Yes — every {locality} client gets the standard Entomon warranty: 5 years on termite, 12 months on wood borer, 90-day free-callback on cockroach, bed bug, rodent and ant treatments. The warranty is honoured anywhere in our Pune service area."
+    "question": "Is the guarantee the same for {locality} clients?",
+    "answer": "Yes — every {locality} client gets the standard Entomon guarantee: if pests return within your service window, we come back and re-treat at no extra charge. It's honoured anywhere in our Pune service area."
   },
   "locality-near-me": {
     "scope": "locality",

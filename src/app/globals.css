@@ -2,13 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --radius: 0.875rem;
+  --emerald-deep: #064e3b;
+  --emerald-mid: #0d7a5f;
+  --gold: #c9a84c;
+  --gold-light: #e0c274;
+  --cream: #f5f0e0;
+  --ink: #0b1210;
+  --border-soft: #d9e6df;
+
+  --gradient-emerald: linear-gradient(135deg, var(--emerald-deep) 0%, var(--emerald-mid) 100%);
+  --gradient-gold: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  --shadow-soft: 0 8px 24px -12px rgb(6 78 59 / 0.15);
+  --shadow-elegant: 0 20px 40px -20px rgb(6 78 59 / 0.3);
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  font-family: var(--font-inter), "Roboto", sans-serif;
-  color: #010208;
+  font-family: var(--font-body), "Roboto", sans-serif;
+  color: var(--ink);
   background: #ffffff;
 }
 
@@ -16,10 +32,28 @@ body {
   .text-balance {
     text-wrap: balance;
   }
+
+  .bento-card {
+    @apply rounded-2xl bg-white border border-brand-100 shadow-primary transition-[transform,box-shadow] duration-300;
+  }
+  .bento-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-elegant);
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 700ms ease-out, transform 700ms ease-out;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .prose-entomon {
-  color: rgb(15 23 42 / 0.85);
+  color: rgb(11 18 16 / 0.85);
   line-height: 1.7;
   font-size: 1rem;
 }
@@ -27,21 +61,21 @@ body {
   margin-top: 1.25rem;
 }
 .prose-entomon h2 {
-  font-family: var(--font-orbitron), sans-serif;
+  font-family: var(--font-heading), sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
-  color: #1f4d39;
+  color: var(--emerald-deep);
   margin-top: 2.5rem;
 }
 .prose-entomon h3 {
-  font-family: var(--font-orbitron), sans-serif;
+  font-family: var(--font-heading), sans-serif;
   font-size: 1.15rem;
   font-weight: 700;
-  color: #2D6A4F;
+  color: var(--emerald-mid);
   margin-top: 2rem;
 }
 .prose-entomon a {
-  color: #1f4d39;
+  color: var(--emerald-deep);
   text-decoration: underline;
 }
 .prose-entomon ul,
@@ -51,9 +85,9 @@ body {
 .prose-entomon ul { list-style: disc; }
 .prose-entomon ol { list-style: decimal; }
 .prose-entomon li + li { margin-top: 0.5rem; }
-.prose-entomon strong { color: #1f4d39; }
+.prose-entomon strong { color: var(--emerald-deep); }
 .prose-entomon code {
-  background: #f0f9f4;
+  background: var(--cream);
   padding: 0.1rem 0.3rem;
   border-radius: 0.25rem;
   font-size: 0.9em;
@@ -65,15 +99,15 @@ body {
 }
 .prose-entomon th,
 .prose-entomon td {
-  border: 1px solid #dcf1e3;
+  border: 1px solid var(--border-soft);
   padding: 0.5rem 0.75rem;
   text-align: left;
   font-size: 0.95rem;
 }
-.prose-entomon th { background: #f0f9f4; color: #1f4d39; }
+.prose-entomon th { background: var(--cream); color: var(--emerald-deep); }
 .prose-entomon blockquote {
-  border-left: 4px solid #2D6A4F;
-  background: #f0f9f4;
+  border-left: 4px solid var(--emerald-mid);
+  background: var(--cream);
   padding: 0.75rem 1rem;
   font-style: italic;
 }

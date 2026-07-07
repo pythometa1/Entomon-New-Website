@@ -27,14 +27,14 @@ export function ArticleSchema({
         "@type": "Article",
         headline: title,
         description,
-        image: image ? [image] : [`${SITE.url}/logo.webp`],
+        image: image ? [image] : [`${SITE.url}/images/Navbar/logo-mark.png`],
         author: { "@type": "Organization", name: author },
         publisher: {
           "@type": "Organization",
           name: SITE.legalName,
           logo: {
             "@type": "ImageObject",
-            url: `${SITE.url}/logo.webp`,
+            url: `${SITE.url}/images/Navbar/logo-mark.png`,
           },
         },
         datePublished,

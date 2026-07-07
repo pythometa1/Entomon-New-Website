@@ -1,7 +1,7 @@
 {
   "short_name": "Entomon",
   "name": "Entomon Pest Solutions",
-  "description": "Govt-licensed pest control in Pune. Termite, cockroach, bed bug, mosquito treatments from ₹1,499.",
+  "description": "Govt-licensed pest control in Pune. Termite, cockroach, bed bug, mosquito treatments.",
   "icons": [
     {
       "src": "/favicon.ico",
@@ -9,16 +9,16 @@
       "type": "image/x-icon"
     },
     {
-      "src": "/logo.webp",
-      "type": "image/webp",
-      "sizes": "512x512",
+      "src": "/images/Navbar/logo-mark.png",
+      "type": "image/png",
+      "sizes": "415x415",
       "purpose": "any"
     }
   ],
   "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#2D6A4F",
+  "theme_color": "#064e3b",
   "background_color": "#ffffff",
   "scope": "/",
   "categories": ["business", "lifestyle", "utilities"],

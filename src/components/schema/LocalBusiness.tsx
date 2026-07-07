@@ -48,11 +48,10 @@ export function LocalBusinessSchema({
         name: SITE.name,
         legalName: SITE.legalName,
         url: SITE.url,
-        image: `${SITE.url}/logo.webp`,
-        logo: `${SITE.url}/logo.webp`,
+        image: `${SITE.url}/images/Navbar/logo-mark.png`,
+        logo: `${SITE.url}/images/Navbar/logo-mark.png`,
         telephone: SITE.phone,
         email: SITE.email,
-        priceRange: SITE.priceRange,
         currenciesAccepted: SITE.currency,
         paymentAccepted: "Cash, UPI, Credit Card, Debit Card",
         openingHoursSpecification: [

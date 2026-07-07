@@ -9,14 +9,25 @@ const config: Config = {
   ],
   theme: {
     fontFamily: {
-      primary: ["var(--font-orbitron)", "sans-serif"],
-      secondary: ["var(--font-inter)", "sans-serif"],
-      sans: ["var(--font-inter)", "Roboto", "sans-serif"],
+      primary: ["var(--font-heading)", "sans-serif"],
+      secondary: ["var(--font-body)", "sans-serif"],
+      sans: ["var(--font-body)", "Roboto", "sans-serif"],
     },
     container: {
       padding: {
         DEFAULT: "1.5rem",
         lg: "3rem",
+      },
+      // Deliberately excludes the xsm/ssm breakpoints below: those are meant
+      // for one-off responsive utilities, not for the .container max-width
+      // ladder — including them clamped .container to 300-400px on most
+      // phones (300 <= viewport < 400), which broke mobile layout site-wide.
+      screens: {
+        sm: "640px",
+        md: "768px",
+        lg: "1024px",
+        xl: "1280px",
+        xxl: "1436px",
       },
     },
     screens: {
@@ -30,17 +41,36 @@ const config: Config = {
     },
     extend: {
       colors: {
-        body: "#010208",
+        body: "var(--ink)",
         brand: {
-          DEFAULT: "#2D6A4F",
-          50: "#f0f9f4",
-          100: "#dcf1e3",
-          500: "#2D6A4F",
-          700: "#1f4d39",
+          DEFAULT: "var(--emerald-deep)",
+          50: "var(--cream)",
+          100: "var(--border-soft)",
+          500: "var(--emerald-mid)",
+          700: "var(--emerald-deep)",
         },
+        accent: {
+          DEFAULT: "var(--gold)",
+          foreground: "var(--emerald-deep)",
+        },
+        cream: "var(--cream)",
       },
       boxShadow: {
-        primary: "0px 4px 40px rgba(0, 0, 0, 0.03)",
+        primary: "var(--shadow-soft)",
+        elegant: "var(--shadow-elegant)",
+      },
+      borderRadius: {
+        sm: "calc(var(--radius) - 4px)",
+        md: "calc(var(--radius) - 2px)",
+        lg: "var(--radius)",
+        xl: "calc(var(--radius) + 4px)",
+        "2xl": "calc(var(--radius) + 8px)",
+        "3xl": "calc(var(--radius) + 12px)",
+        "4xl": "calc(var(--radius) + 16px)",
+      },
+      backgroundImage: {
+        "gradient-emerald": "var(--gradient-emerald)",
+        "gradient-gold": "var(--gradient-gold)",
       },
     },
   },

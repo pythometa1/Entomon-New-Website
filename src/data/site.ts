@@ -48,7 +48,6 @@ export const SITE = {
   },
 
   // Used by Schema.org and structured data
-  priceRange: "₹₹",
   currency: "INR",
   serviceArea: ["Pune", "Pimpri-Chinchwad"],
 

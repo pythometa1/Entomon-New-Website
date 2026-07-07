@@ -17,21 +17,17 @@ The **Central Insecticides Board & Registration Committee** licences pest manage
 
 ## 2. What chemicals will you use, and are they approved for residential use?
 
-The right answer mentions actives by name — e.g. *Imidacloprid 30.5% SC* for termite, *Fipronil gel* for cockroach, *Bromadiolone wax block* for rodents. The wrong answer is "we use the latest international formula" or "trade secret."
+The right answer names the treatment type and confirms it's CIB&RC-registered for residential use — for example a termiticide barrier treatment, a gel bait for cockroaches, or a tamper-proof bait station for rodents. The wrong answer is "we use the latest international formula" or "trade secret."
 
 ## 3. Will the technician wear identifiable uniform and ID?
 
 A real pest control technician comes in branded uniform, with a company ID card, and shows you the chemicals before mixing. If they show up in plain clothes carrying unmarked containers — that's a red flag.
 
-## 4. What's the warranty, and is it in writing?
+## 4. What's the guarantee, and is it in writing?
 
-Industry-standard warranties in 2026:
+A reputable company should guarantee a free re-service if the pest returns within a defined service window — ask exactly what that window covers for your specific treatment, and get it in writing.
 
-- **Termite control:** 5-year warranty
-- **Wood borer:** 12-month warranty
-- **Cockroach, bed bug, rodent, ant:** 90-day free-callback guarantee
-
-The warranty card should be **issued the same day**, list every treated area, and remain valid even if the property is sold. If the warranty is verbal, it doesn't exist.
+The guarantee document should be **issued the same day**, list every treated area, and remain valid even if the property is sold. If the guarantee is only verbal, it doesn't exist.
 
 ## 5. How many treatment cycles, and how far apart?
 
@@ -54,10 +50,10 @@ You should receive a quote on company letterhead listing:
 - Property area / number of rooms
 - Chemicals to be used
 - Number of cycles / visits
-- Warranty period
-- GST clearly separated
+- Guarantee terms
+- Total clearly itemised, taxes included
 
-A WhatsApp message saying "₹2,000 for full pest control" is not a quote.
+A one-line WhatsApp message with no breakdown is not a quote.
 
 ## 8. What's your insurance coverage?
 
@@ -77,9 +73,9 @@ The technician arriving at your door determines 80% of treatment quality. Ask:
 ## Red flags to walk away from
 
 - **Cash-only.** Reputable firms accept UPI, card and bank transfer.
-- **No quote in writing.** "Pay me ₹3,000 and I'll spray everything" is not pest control.
-- **Pressure tactics.** "This is a special price only today" is a sales technique, not professional service.
-- **No warranty card.** As above — verbal warranties don't exist.
+- **No quote in writing.** "Pay me in cash and I'll spray everything, no paperwork" is not pest control.
+- **Pressure tactics.** "This is a special offer only today" is a sales technique, not professional service.
+- **No guarantee in writing.** As above — verbal guarantees don't exist.
 - **Strong chemical smell.** Modern pest control is largely odourless. A heavy chemical smell often indicates illegal or diluted chemicals.
 
 ## Entomon's checklist for Pune clients

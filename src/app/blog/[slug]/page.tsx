@@ -4,6 +4,7 @@ import Link from "next/link";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { CTASection } from "@/components/CTASection";
 import { ArticleSchema } from "@/components/schema/Article";
 import { getBlogPost, listBlogPosts } from "@/lib/blog";
 
@@ -96,6 +97,8 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           </Link>
         </footer>
       </article>
+
+      <CTASection />
     </>
   );
 }
